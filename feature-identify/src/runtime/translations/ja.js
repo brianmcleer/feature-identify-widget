@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "いくつかのポップアップソースは、クライドできませんでした. 結果は現況です。",
         exprError: "(圧縮エラー)",
         exprDefaultLabel: "式",
-        defaultTitle: "フィーチャ",
+        defaultTitle: "スタッフ",
         close: "閉じる",
         popupModeHint: "地図をクリックします。 ネイティブマップのポップアップ結果が最初に表示され、REST エンドポイント結果が最後に表示されます。",
         popupUnavailable: "このデバイスでマップのポップアップを開くことができませんので、最初の結果は代わりにここに表示されます。",

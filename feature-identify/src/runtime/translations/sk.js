@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Niektoré popup zdroje nemohli byť pýtať. Úspešné výsledky sa stále ukazujú.",
         exprError: "(expresia chyba)",
         exprDefaultLabel: "Výraz",
-        defaultTitle: "Prvok",
+        defaultTitle: "Funkcia",
         close: "Zatvoriť",
         popupModeHint: "Kliknite na mapu. Native mapové popup výsledky sa objavia ako prvé, a nakonfigurované REST koncových výsledkov sa objaví posledný.",
         popupUnavailable: "Na tomto zariadení nebolo možné otvoriť vyskakovaciu mapu, takže sa tu namiesto toho zobrazí prvý výsledok.",

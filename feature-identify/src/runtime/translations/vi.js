@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Một số nguồn bật lên không thể truy vấn. Kết quả thành công vẫn được hiển thị.",
         exprError: "(lỗi gây ấn tượng)",
         exprDefaultLabel: "Biểu thức",
-        defaultTitle: "Đối tượng",
+        defaultTitle: "Tính năng",
         close: "Đóng",
         popupModeHint: "Ấn vào bản đồ. Kết quả bật lên bản đồ bản đồ bản địa xuất hiện đầu tiên, và kết quả đã cấu hình điểm kết thúc được hiển thị cuối cùng.",
         popupUnavailable: "Không thể mở bản đồ bật lên trên thiết bị này, kết quả đầu tiên được hiển thị ở đây.",

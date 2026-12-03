@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Neki skočni izvori nisu mogli biti upitan. Uspješni rezultati su još uvijek prikazani.",
         exprError: "(Izraz greška)",
         exprDefaultLabel: "Izraz",
-        defaultTitle: "Geoobjekt",
+        defaultTitle: "Osobine",
         close: "Zatvori",
         popupModeHint: "Kliknite na mapu. Native map popup rezultati se pojavljuju prvi, a konfigurirani REST ishodi se pojavljuju posljednji.",
         popupUnavailable: "Skočni prikaz mape nije mogao biti otvoren na ovom uređaju, pa je prvi rezultat prikazan ovdje.",

@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Nogle popup kilder kunne ikke spørges. Resultaterne er stadig vellykkede.",
         exprError: "(udtryksfejl)",
         exprDefaultLabel: "Udtryk",
-        defaultTitle: "Objekt",
+        defaultTitle: "Funktion",
         close: "Luk",
         popupModeHint: "Klik på kortet. Native kort popup resultater vises først, og konfigurerede REST endpoint resultater vises sidst.",
         popupUnavailable: "Kortet popup kunne ikke åbnes på denne enhed, så det første resultat vises her i stedet.",

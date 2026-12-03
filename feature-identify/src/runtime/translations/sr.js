@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Neki skočni izvori nisu mogli biti upitan. Uspešni rezultati su još uvek prikazani.",
         exprError: "(Izražavanje greška)",
         exprDefaultLabel: "Izraz",
-        defaultTitle: "Funkcionalnost",
+        defaultTitle: "Vazduh",
         close: "Zatvori",
         popupModeHint: "Kliknite na mapu. Native map popup rezultati pojavljuju prvi, i konfigurisani REST ishod rezultati se pojavljuju poslednji.",
         popupUnavailable: "Mapa popup nije mogla biti otvorena na ovom uređaju, tako da je prvi rezultat prikazan ovde umesto toga.",

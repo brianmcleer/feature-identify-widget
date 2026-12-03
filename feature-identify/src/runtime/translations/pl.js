@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Niektóre źródła nie mogły zostać zapytane. Nadal widoczne są pomyślne wyniki.",
         exprError: "(błąd wyrażenia)",
         exprDefaultLabel: "Wyrażenie",
-        defaultTitle: "Obiekt",
+        defaultTitle: "Cecha",
         close: "Zamknij",
         popupModeHint: "Kliknij na mapę. Native map wyskakujące wyniki pojawiają się najpierw, a skonfigurowane wyniki punktu końcowego REST wydają się ostatnie.",
         popupUnavailable: "Na tym urządzeniu nie można było otworzyć mapy, więc pierwszy wynik jest pokazany tutaj.",

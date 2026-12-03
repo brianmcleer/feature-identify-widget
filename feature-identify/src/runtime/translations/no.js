@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Noen popup-kilder kan ikke spørres. Vellykkede resultater er fortsatt vist.",
         exprError: "(uttrykksfeil)",
         exprDefaultLabel: "Uttrykk",
-        defaultTitle: "Geoobjekt",
+        defaultTitle: "Funksjon",
         close: "Lukk",
         popupModeHint: "Klikk på kartet. Native kart popup resultater vises først, og konfigurert REST sluttpunkt resultater vises sist.",
         popupUnavailable: "Kart popup kunne ikke åpnes på denne enheten, så det første resultatet vises her i stedet.",

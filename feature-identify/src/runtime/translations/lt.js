@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Kai kurie iššokantys šaltiniai negalėjo būti užklausti. Vis dar rodomi sėkmingi rezultatai.",
         exprError: "(išraiškos klaida)",
         exprDefaultLabel: "Išraiška",
-        defaultTitle: "Elementai",
+        defaultTitle: "Atvaizdas",
         close: "Uždaryti",
         popupModeHint: "Paspauskite žemėlapį. Native map iššokantis rezultatai pasirodo pirma, ir sukonfigūruotas REST baigtis rezultatai atrodo paskutinis.",
         popupUnavailable: "Šiame įrenginyje nepavyko atverti žemėlapio, todėl čia rodomas pirmasis rezultatas.",

@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Mõnedest hüpikaknaallikatest ei olnud võimalik pärida. Edukaid tulemusi on veel näha.",
         exprError: "(väljendusviga)",
         exprDefaultLabel: "Avaldis",
-        defaultTitle: "Objekt",
+        defaultTitle: "Funktsioon",
         close: "Sule",
         popupModeHint: "Klõpsake kaardil. Native kaardi hüpikakna tulemused ilmuvad esimesena ja konfigureeritud REST tulemusnäitaja tulemused ilmuvad viimasena.",
         popupUnavailable: "Kaardi hüpikakna avamine selles seadmes nurjus, seega näidatakse siin esimest tulemust.",

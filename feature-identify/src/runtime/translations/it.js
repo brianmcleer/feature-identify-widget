@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Alcune fonti popup non potevano essere interrogate. I risultati positivi sono ancora mostrati.",
         exprError: "(errore di espressione)",
         exprDefaultLabel: "Espressione",
-        defaultTitle: "Funzionalità",
+        defaultTitle: "Caratteristica",
         close: "Chiudi",
         popupModeHint: "Clicca sulla mappa. I risultati del popup della mappa nativa appaiono in primo luogo e i risultati finali di REST configurati appaiono ultimi.",
         popupUnavailable: "Il popup della mappa non poteva essere aperto su questo dispositivo, quindi il primo risultato è mostrato qui invece.",

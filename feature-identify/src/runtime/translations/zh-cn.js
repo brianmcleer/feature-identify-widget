@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "无法询问一些弹出源 。 仍然显示出成功的结果。",
         exprError: "(表达错误)",
         exprDefaultLabel: "表达式",
-        defaultTitle: "功能",
+        defaultTitle: "特性",
         close: "关闭",
         popupModeHint: "点击地图。 本地地图弹出结果先出现, 配置的 REST 端点结果最后出现 。",
         popupUnavailable: "无法在此设备上打开地图弹出, 因此在此显示第一个结果 。",

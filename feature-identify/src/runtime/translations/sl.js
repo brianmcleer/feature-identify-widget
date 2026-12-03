@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Nekaterih pojavnih virov ni bilo mogoče preveriti. Uspešni rezultati so še vedno prikazani.",
         exprError: "(izrazna napaka)",
         exprDefaultLabel: "Izraz",
-        defaultTitle: "Geoobjekt",
+        defaultTitle: "Lastnosti",
         close: "Zapri",
         popupModeHint: "Klikni na zemljevid. Najprej se pojavijo naravni rezultati pojavov na zemljevidu, zadnji pa so nastavljeni rezultati REST.",
         popupUnavailable: "Prikaza zemljevida na tej napravi ni bilo mogoče odpreti, zato je prvi rezultat prikazan tukaj.",

@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "מקורות פופאפ לא יכולים להיות מודאגים. תוצאות מוצלחות עדיין מוצגות.",
         exprError: "(שגיאה ביטוי)",
         exprDefaultLabel: "ביטוי",
-        defaultTitle: "ישות",
+        defaultTitle: "תכונות",
         close: "סגירה",
         popupModeHint: "לחץ על המפה תוצאות הפופאפ של המפה Native מופיע לראשונה, והגדרת תוצאות REST Endpoint מופיעות לבסוף.",
         popupUnavailable: "לא ניתן לפתוח את המפה על המכשיר, ולכן התוצאה הראשונה מוצגת כאן במקום.",

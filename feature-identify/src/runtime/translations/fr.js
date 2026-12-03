@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Il n'a pas été possible de s'interroger sur certaines sources. Les résultats obtenus sont encore visibles.",
         exprError: "(erreur d'expression)",
         exprDefaultLabel: "Expression",
-        defaultTitle: "Entité",
+        defaultTitle: "Fonctionnalité",
         close: "Fermer",
         popupModeHint: "Cliquez sur la carte. Les résultats contextuels de la carte native apparaissent en premier, et les résultats finals de REST configurés apparaissent en dernier.",
         popupUnavailable: "Le popup de la carte ne peut pas être ouvert sur ce périphérique, donc le premier résultat est affiché ici à la place.",

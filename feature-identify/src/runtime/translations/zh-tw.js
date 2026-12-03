@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "無法查詢一些彈出來源 。 仍然顯示成功的成果 。",
         exprError: "(表情錯誤)",
         exprDefaultLabel: "運算式",
-        defaultTitle: "圖徵",
+        defaultTitle: "特性",
         close: "關閉",
         popupModeHint: "按下地圖 。 本地地圖彈出結果先出現, 而配置的 REST 端點結果最後出現 。",
         popupUnavailable: "此裝置無法開啟地圖彈出, 因此在這裡顯示第一個結果 。",

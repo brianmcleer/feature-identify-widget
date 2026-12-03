@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Unele surse popup nu a putut fi interogat. Rezultatele de succes sunt încă afișate.",
         exprError: "(eroare de exprimare)",
         exprDefaultLabel: "Expresie",
-        defaultTitle: "Obiect spaţial",
+        defaultTitle: "Caracteristici",
         close: "Închidere",
         popupModeHint: "Faceţi clic pe hartă. Rezultatele popup hartă nativă apar mai întâi, și rezultatele finale REST configurate apar ultima.",
         popupUnavailable: "Harta popup nu a putut fi deschis pe acest dispozitiv, astfel încât primul rezultat este afișat aici în schimb.",

@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Algumas fontes popup não puderam ser consultadas. Os resultados bem sucedidos ainda são mostrados.",
         exprError: "(erro de expressão)",
         exprDefaultLabel: "Expressão",
-        defaultTitle: "Elemento",
+        defaultTitle: "Característica",
         close: "Fechar",
         popupModeHint: "Clique no mapa. Os resultados de popup de mapas nativos aparecem primeiro, e os resultados de finalização REST configurados aparecem por último.",
         popupUnavailable: "A janela do mapa não pôde ser aberta neste dispositivo, pelo que o primeiro resultado é mostrado aqui.",

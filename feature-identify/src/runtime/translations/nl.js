@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Sommige popupbronnen konden niet worden gevraagd. Succesvolle resultaten worden nog steeds getoond.",
         exprError: "(expressiefout)",
         exprDefaultLabel: "Expressie",
-        defaultTitle: "Object",
+        defaultTitle: "Functie",
         close: "Sluiten",
         popupModeHint: "Klik op de kaart. Native map popup resultaten verschijnen eerst, en geconfigureerde REST eindpunt resultaten verschijnen als laatste.",
         popupUnavailable: "De kaartpopup kon niet geopend worden op dit apparaat, dus het eerste resultaat wordt hier getoond.",

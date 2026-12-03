@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Nebija iespējams noskaidrot dažus izlecošos avotus. Veiksmīgi rezultāti joprojām tiek rādīti.",
         exprError: "(izteiksmes kļūda)",
         exprDefaultLabel: "Izteiksme",
-        defaultTitle: "Elements",
+        defaultTitle: "Īpašība",
         close: "Aizvērt",
         popupModeHint: "Noklikšķiniet uz kartes. Dzimtā karte uznirst rezultāti parādās vispirms, un konfigurēts REST galarezultāti parādās pēdējais.",
         popupUnavailable: "Šajā ierīcē neizdevās atvērt kartes izlecošo logu, tāpēc šeit ir redzams pirmais rezultāts.",

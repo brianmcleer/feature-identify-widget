@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "일부 팝업 소스는 queried 수 없습니다. 성공적인 결과가 여전히 표시됩니다.",
         exprError: "(압축 오류)",
         exprDefaultLabel: "식",
-        defaultTitle: "기능",
+        defaultTitle: "제품 정보",
         close: "닫기",
         popupModeHint: "지도를 클릭합니다. 기본 맵 팝업 결과가 먼저 나타나고, 구성 REST 엔드포인트 결과가 마지막으로 나타납니다.",
         popupUnavailable: "맵 팝업이 장치에서 열 수 없습니다, 그래서 첫 번째 결과는 여기에 표시됩니다.",

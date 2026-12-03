@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Algunas fuentes emergentes no pueden ser consultadas. Todavía se muestran resultados exitosos.",
         exprError: "( error de expresión)",
         exprDefaultLabel: "Expresión",
-        defaultTitle: "Función",
+        defaultTitle: "Característica",
         close: "Cerrar",
         popupModeHint: "Haga clic en el mapa. Los resultados emergentes del mapa nativo aparecen primero, y los resultados configurados del punto final REST aparecen últimos.",
         popupUnavailable: "El popup del mapa no se puede abrir en este dispositivo, por lo que el primer resultado se muestra aquí en su lugar.",

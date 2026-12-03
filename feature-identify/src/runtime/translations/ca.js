@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "No s' han pogut consultar algunes fonts emergents. Encara es mostren resultats amb èxit.",
         exprError: "(Error d' expressió)",
         exprDefaultLabel: "Expressió",
-        defaultTitle: "Entitat",
+        defaultTitle: "Característica",
         close: "Tanca",
         popupModeHint: "Feu clic sobre el mapa. Els resultats natius del mapa apareixen primer, i s' han configurat els resultats del punt d' acabament.",
         popupUnavailable: "El emergent del mapa no s' ha pogut obrir en aquest dispositiu, per tant el primer resultat es mostra aquí.",

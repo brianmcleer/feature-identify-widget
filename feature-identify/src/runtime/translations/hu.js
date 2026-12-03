@@ -15,7 +15,7 @@ System.register([], function (e) {
         partialResults: "Néhány popup forrást nem lehetett megkérdőjelezni. A sikeres eredmények még mindig láthatók.",
         exprError: "(kifejezési hiba)",
         exprDefaultLabel: "Kifejezés",
-        defaultTitle: "Elem",
+        defaultTitle: "Jellemzők",
         close: "Bezárás",
         popupModeHint: "Kattints a térképre. Az őshonos térkép popup eredmények jelennek meg először, és a konfigurált REST végpont eredmények jelennek meg utoljára.",
         popupUnavailable: "A térkép megjelenését nem sikerült megnyitni ezen az eszközön, így az első eredmény itt látható.",

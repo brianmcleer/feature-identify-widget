@@ -107,7 +107,7 @@ System.register([], function (e) {
         parcelFeatureParcelNum: "\"Parcel \" + $feature. PARCEL NUM",
         roundFeatureAcres2Acres: "Round($feature. Acres, 2) + \" dönüm\"",
         help: "Yardım",
-        showHelpGuide: "Show help guide",
+        showHelpGuide: "Yardım kılavuzunu göster",
         showTheQuestionMarkButtonThat: "Widget'ı açan soru işaret düğmesine göster"
       })
     }
