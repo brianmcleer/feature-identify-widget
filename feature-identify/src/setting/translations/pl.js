@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Ostrzeżenie: warstwa nie zawiera listy możliwości zapytania.",
         testFailed: "Badanie nie powiodło się:",
         testTimeout: "usługa nie odpowiedziała na czas.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Port {port} jest bezpośrednim portem ArcGIS Server. Zazwyczaj nie można do niego dodzwonić się z telefonów lub spoza sieci. Użyj adresu URL Web Adaptora w standardowym porcie.",
         lintHttp: "URL używa http. Aplikacje obsługiwane przez https nie mogą go załadować.",
         lintInvalid: "To nie jest poprawny adres URL.",

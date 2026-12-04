@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Brīdinājums: slānis neuzskaita vaicājuma iespējas.",
         testFailed: "Neveiksmīgs tests:",
         testTimeout: "dienests neatbildēja laikā.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Osta {port} ir tieša ArcGIS servera pieslēgvieta. To parasti nevar sasniegt no tālruņiem vai ārpus jūsu tīkla. Izmantojiet standarta porta tīmekļa adaptera URL.",
         lintHttp: "URL izmanto http. Lietotnes, kas tika pasniegtas virs https, nevar to ielādēt.",
         lintInvalid: "Šis nav derīgs URL.",

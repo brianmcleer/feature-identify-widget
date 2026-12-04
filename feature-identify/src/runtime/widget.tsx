@@ -45,6 +45,14 @@ interface LayerEntry {
    * be starved of drawing without affecting query results. */
   queryLayer?: any
   displayField: string
+  /** Title sources read from the service when the entry was built, in
+   * Esri's order after the popup title: first attribute table column, then
+   * the label field. Read once so the widget's own popup template (assigned
+   * to the layer after a query) never feeds back into the title. */
+  popupTitleTemplate?: string
+  tableField?: string
+  labelField?: string
+  objectIdField?: string
   fields: FieldInfo[]
   dataSourceId?: string
   dataSource?: any
@@ -122,7 +130,6 @@ const Widget = (props: WidgetProps): React.ReactElement => {
   const jmvRef = React.useRef<JimuMapView>(null)
   const clickDetachRef = React.useRef<(() => void) | null>(null)
   const popupDetachRef = React.useRef<(() => void) | null>(null)
-  const legacyWatchHandlesRef = React.useRef<any[]>([])
   const popupElementRef = React.useRef<any>(null)
   const popupResolvePromiseRef = React.useRef<Promise<any> | null>(null)
   const highlightLayerRef = React.useRef<any>(null)
@@ -257,7 +264,6 @@ const Widget = (props: WidgetProps): React.ReactElement => {
       Graphic,
       GraphicsLayer,
       Extent,
-      reactiveUtils,
       PopupTemplate,
       ExpressionContent,
       ElementExpressionInfo
@@ -266,7 +272,6 @@ const Widget = (props: WidgetProps): React.ReactElement => {
       'esri/Graphic',
       'esri/layers/GraphicsLayer',
       'esri/geometry/Extent',
-      'esri/core/reactiveUtils',
       'esri/PopupTemplate',
       'esri/popup/content/ExpressionContent',
       'esri/popup/ElementExpressionInfo'
@@ -276,7 +281,6 @@ const Widget = (props: WidgetProps): React.ReactElement => {
       Graphic,
       GraphicsLayer,
       Extent,
-      reactiveUtils,
       PopupTemplate,
       ExpressionContent,
       ElementExpressionInfo
@@ -438,7 +442,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         const dataSourceJsonCreator = (dataSourceUtils as any)?.dataSourceJsonCreator
         if (!dataSourceJsonCreator ||
             typeof dataSourceJsonCreator.createDataSourceJsonByJSAPILayer !== 'function') {
-          throw new Error('Experience Builder could not create a runtime data source for the configured endpoint.')
+          throw new Error(nls('errRuntimeDataSource'))
         }
 
         const rawDataSourceJson = await Promise.resolve(
@@ -616,7 +620,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
 
       if (requiresRuntimeBridge) {
         if (!activeJimuMapView || typeof activeJimuMapView.addLayerAndCreateJimuLayerView !== 'function') {
-          throw new Error('The active map cannot register the configured endpoint for popup data actions.')
+          throw new Error(nls('errMapCannotRegister'))
         }
 
         const runtimeEntry = await ensureRuntimeDataSource(normalized)
@@ -627,12 +631,12 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         }
 
         if (typeof dataSource?.createJSAPILayerByDataSource !== 'function') {
-          throw new Error('The configured endpoint data source cannot create an ArcGIS layer.')
+          throw new Error(nls('errDataSourceNoLayer'))
         }
 
         try {
           layer = await dataSource.createJSAPILayerByDataSource(undefined, false, true)
-          if (!layer) throw new Error('The configured endpoint data source did not return an ArcGIS layer.')
+          if (!layer) throw new Error(nls('errDataSourceNoLayerReturned'))
           try {
             layer.id = `${dataSourceId}-map-${hashString(String(activeJimuMapView.id || 'active'))}`
           } catch (e) {}
@@ -668,7 +672,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
             resolvedDataSourceId || jimuLayerView?.layerDataSourceId || jimuLayerView?.dataSourceId || ''
           )
           if (!jimuLayerView || (linkedDataSourceId && linkedDataSourceId !== dataSourceId)) {
-            throw new Error('The configured endpoint layer was not linked to its Experience Builder data source.')
+            throw new Error(nls('errLayerNotLinked'))
           }
         } catch (error) {
           if (jimuLayerView && typeof activeJimuMapView.removeJimuLayerView === 'function') {
@@ -734,6 +738,10 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         layer,
         queryLayer: (runtimeSource && runtimeSource !== layer && !runtimeSource.destroyed) ? runtimeSource : layer,
         displayField: layer.displayField || '',
+        popupTitleTemplate: typeof layer.popupTemplate?.title === 'string' ? layer.popupTemplate.title : '',
+        tableField: firstTableTemplateField(layer),
+        labelField: labelingInfoField(layer),
+        objectIdField: layer.objectIdField || '',
         fields,
         dataSourceId,
         dataSource,
@@ -753,6 +761,55 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         delete layerLoadsRef.current[normalized]
       }
     }
+  }
+
+  /** First field element of an attributeTableTemplate, searching groups. */
+  const firstTableTemplateField = (layer: any): string => {
+    const walk = (elements: any): string => {
+      const list = elements && typeof elements.toArray === 'function' ? elements.toArray() : elements
+      if (!Array.isArray(list)) return ''
+      for (const element of list) {
+        if (!element) continue
+        if (element.type === 'field' && element.fieldName) return String(element.fieldName)
+        if (element.type === 'group') {
+          const nested = walk(element.elements)
+          if (nested) return nested
+        }
+      }
+      return ''
+    }
+    try { return walk(layer?.attributeTableTemplate?.elements) } catch (e) { return '' }
+  }
+
+  /** Field behind the first label class when it labels with one plain field. */
+  const labelingInfoField = (layer: any): string => {
+    try {
+      const labelClass = Array.isArray(layer?.labelingInfo) ? layer.labelingInfo[0] : null
+      if (!labelClass) return ''
+      const expression = String(labelClass.labelExpressionInfo?.expression || '').trim()
+      const arcade = expression.match(/^\$feature\.([A-Za-z_][\w]*)\s*;?$/) ||
+        expression.match(/^\$feature\[\s*["']([^"']+)["']\s*\]\s*;?$/)
+      if (arcade) return arcade[1]
+      const legacy = String(labelClass.labelExpression || '').trim().match(/^\[([^\]]+)\]$/)
+      return legacy ? legacy[1] : ''
+    } catch (e) {
+      return ''
+    }
+  }
+
+  /** Popup title with {FIELD} tokens filled; empty when a token has no value. */
+  const fillTitleTemplate = (template: string, attributes: any, fieldByName: Record<string, FieldInfo>): string => {
+    if (!template || !/\{[^}]+\}/.test(template)) return ''
+    const keys = Object.keys(attributes || {})
+    let missing = false
+    const filled = template.replace(/\{([^}]+)\}/g, (match: string, name: string) => {
+      const upper = name.trim().toUpperCase()
+      const key = keys.find(k => k.toUpperCase() === upper)
+      const text = key ? formatValue(attributes[key], fieldByName[upper]) : ''
+      if (!text) missing = true
+      return text
+    })
+    return missing ? '' : filled.trim()
   }
 
   const formatValue = (raw: any, field?: FieldInfo): string => {
@@ -1024,11 +1081,19 @@ const Widget = (props: WidgetProps): React.ReactElement => {
       return attributeKeys.find(key => key.toUpperCase() === upper)
     }
 
-    const titleFieldName = String(layerConfig.titleField || entry.displayField || '').trim()
-    const titleKey = findKey(titleFieldName)
-    let resultTitle = titleKey
-      ? formatValue(attributes[titleKey], fieldByName[titleKey.toUpperCase()])
-      : ''
+    // Title order: the field set in this widget's settings, then Esri's
+    // order: popup title, first attribute table column, label field, display
+    // field, object id. A title expression (below) still wins over all of them.
+    const valueOfField = (name?: string): string => {
+      const key = findKey(String(name || '').trim())
+      return key ? formatValue(attributes[key], fieldByName[key.toUpperCase()]) : ''
+    }
+    let resultTitle = valueOfField(layerConfig.titleField) ||
+      fillTitleTemplate(entry.popupTitleTemplate || '', attributes, fieldByName) ||
+      valueOfField(entry.tableField) ||
+      valueOfField(entry.labelField) ||
+      valueOfField(entry.displayField) ||
+      valueOfField(entry.objectIdField)
 
     // Every Arcade expression for this feature is evaluated concurrently. The
     // title and each row expression are independent, so there is no reason to
@@ -1704,10 +1769,13 @@ const Widget = (props: WidgetProps): React.ReactElement => {
       return
     }
 
-    const legacyPopup = getView()?.popup
-    if (legacyPopup) {
-      try { legacyPopup.visible = false } catch (e) {}
-      try { legacyPopup.features = [] } catch (e) {}
+    // No popup element resolved yet: close through the map component, and
+    // through the view only when there is no map component.
+    const component = getMapComponent()
+    if (component && typeof component.closePopup === 'function') {
+      try { component.closePopup() } catch (e) {}
+    } else {
+      try { getView()?.closePopup?.() } catch (e) {}
     }
     restorePopupPresentation()
   }
@@ -1860,8 +1928,11 @@ const Widget = (props: WidgetProps): React.ReactElement => {
       } catch (e) {}
     }
 
+    // view.openPopup is deprecated at Maps SDK 5.2. Use it only when the
+    // map has no map component (the Experience Builder 1.22 Map widget
+    // always has one).
     const view = getView()
-    if (view && typeof view.openPopup === 'function') {
+    if (!component && view && typeof view.openPopup === 'function') {
       try {
         const openedViaView = await withComponentPopupEnabled(async () => {
           const settledOpen = await awaitWithTimeout(
@@ -1886,23 +1957,6 @@ const Widget = (props: WidgetProps): React.ReactElement => {
       } catch (e) {
         debugLog(`view.openPopup failed: ${String((e as any)?.message || e)}`)
       }
-    }
-
-    const legacyPopup = view?.popup
-    if (legacyPopup) {
-      try {
-        capturePopupPresentation(legacyPopup)
-        legacyPopup.features = features
-        legacyPopup.location = location
-        legacyPopup.updateLocationEnabled = false
-        legacyPopup.featureMenuOpen = showFeatureMenu
-        legacyPopup.selectedFeatureIndex = 0
-        legacyPopup.visible = true
-        popupOpenedByWidgetRef.current = true
-        highlightFeature(features[0])
-        debugLog('popup opened via legacy view.popup')
-        return true
-      } catch (e) {}
     }
 
     debugLog('every popup strategy failed')
@@ -1974,7 +2028,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
     }
 
     const view = getView()
-    if (view && typeof view.openPopup === 'function') {
+    if (!component && view && typeof view.openPopup === 'function') {
       try {
         const openedViaView = await withComponentPopupEnabled(async () => {
           const settledOpen = await awaitWithTimeout(
@@ -1993,22 +2047,6 @@ const Widget = (props: WidgetProps): React.ReactElement => {
           popupOpenedByWidgetRef.current = true
           return true
         }
-      } catch (e) {}
-    }
-
-    const legacyPopup = view?.popup
-    if (legacyPopup) {
-      try {
-        capturePopupPresentation(legacyPopup)
-        legacyPopup.features = []
-        legacyPopup.title = nls('noResultTitle')
-        legacyPopup.content = cfg.noResultMessage || nls('noResult')
-        legacyPopup.location = location
-        legacyPopup.updateLocationEnabled = false
-        legacyPopup.featureMenuOpen = false
-        legacyPopup.visible = true
-        popupOpenedByWidgetRef.current = true
-        return true
       } catch (e) {}
     }
 
@@ -2346,22 +2384,12 @@ const Widget = (props: WidgetProps): React.ReactElement => {
       originalPopupDisabledRef.current = null
     }
 
+    // Fallback used only when the map had no map component.
     const viewState = originalPopupEnabledRef.current
     if (viewState) {
       try {
-        // Prefer the supported JimuMapView toggle so the Map widget's own
-        // popup bookkeeping stays consistent (same pattern as the built-in
-        // Measure tool). Fall back to the raw MapView property.
-        if (typeof viewState.target.enableClickOpenPopup === 'function') {
-          if (viewState.value) {
-            viewState.target.enableClickOpenPopup()
-          } else {
-            viewState.target.disableClickOpenPopup?.()
-          }
-        } else {
-          viewState.target.popupEnabled = viewState.value
-        }
-        debugLog(`popup ownership released (restored to ${String(viewState.value)})`)
+        viewState.target.popupEnabled = viewState.value
+        debugLog(`popup ownership released via view.popupEnabled (restored to ${String(viewState.value)})`)
       } catch (e) {}
       originalPopupEnabledRef.current = null
     }
@@ -2377,38 +2405,35 @@ const Widget = (props: WidgetProps): React.ReactElement => {
       return
     }
 
-    // Use the MapView switch as the single automatic-popup suppression point.
-    // The widget handles the MapView click itself and opens the popup manually.
-    // Avoid setting mapComponent.popupDisabled here because that property also
-    // blocks programmatic popup opening in current map-component releases.
-    const componentState = originalPopupDisabledRef.current
-    if (componentState) {
-      try { componentState.target.popupDisabled = componentState.value } catch (e) {}
-      originalPopupDisabledRef.current = null
-    }
-
-    // Prefer the supported JimuMapView API used by Esri's own map tools
-    // (e.g. Measure): isClickOpenPopupEnabled / disableClickOpenPopup.
-    // Setting view.popupEnabled directly bypasses the Map widget's own popup
-    // bookkeeping and is retained only as a fallback.
-    const jmv: any = jmvRef.current
-    if (jmv && typeof jmv.disableClickOpenPopup === 'function') {
-      if (!originalPopupEnabledRef.current || originalPopupEnabledRef.current.target !== jmv) {
-        originalPopupEnabledRef.current = {
-          target: jmv,
-          value: typeof jmv.isClickOpenPopupEnabled === 'function'
-            ? jmv.isClickOpenPopupEnabled()
-            : view?.popupEnabled !== false
-        }
+    // Popup ownership goes through mapComponent.popupDisabled (Maps SDK 5.2;
+    // view.popupEnabled is deprecated). popupDisabled also blocks programmatic
+    // opens, so every opener lifts it for the moment of the open and puts it
+    // back only while this widget still owns the popup. The value found here
+    // is restored on release; it is never forced on. view.popupEnabled is the
+    // fallback only when the map has no map component.
+    const component = getMapComponent()
+    if (component && 'popupDisabled' in component) {
+      const viewState = originalPopupEnabledRef.current
+      if (viewState) {
+        try { viewState.target.popupEnabled = viewState.value } catch (e) {}
+        originalPopupEnabledRef.current = null
       }
-      jmv.disableClickOpenPopup()
-      debugLog('popup ownership taken via JimuMapView.disableClickOpenPopup()')
+      const previous = originalPopupDisabledRef.current
+      if (!previous || previous.target !== component) {
+        // A different map took over: give the old one its value back first.
+        if (previous) {
+          try { previous.target.popupDisabled = previous.value } catch (e) {}
+        }
+        originalPopupDisabledRef.current = { target: component, value: component.popupDisabled }
+      }
+      component.popupDisabled = true
+      debugLog('popup ownership taken via mapComponent.popupDisabled = true')
     } else if (view && 'popupEnabled' in view) {
       if (!originalPopupEnabledRef.current || originalPopupEnabledRef.current.target !== view) {
         originalPopupEnabledRef.current = { target: view, value: view.popupEnabled }
       }
       view.popupEnabled = false
-      debugLog('popup ownership taken via view.popupEnabled = false')
+      debugLog('popup ownership taken via view.popupEnabled = false (no map component)')
     }
 
     if (cfg.highlightSelectedFeature) {
@@ -2435,8 +2460,6 @@ const Widget = (props: WidgetProps): React.ReactElement => {
   const bindPopupState = async (interactionVersion: number): Promise<void> => {
     popupDetachRef.current?.()
     popupDetachRef.current = null
-    legacyWatchHandlesRef.current.forEach(handle => handle?.remove?.())
-    legacyWatchHandlesRef.current = []
 
     if (!isWidgetActive() || getConfig().displayMode !== 'popup') return
 
@@ -2469,27 +2492,9 @@ const Widget = (props: WidgetProps): React.ReactElement => {
       return
     }
 
-    const view = getView()
-    const reactiveUtils = coreRef.current?.reactiveUtils
-    if (view?.popup && reactiveUtils) {
-      legacyWatchHandlesRef.current.push(
-        reactiveUtils.watch(
-          () => view.popup?.selectedFeature,
-          (feature: any) => handleSelectedPopupFeature(feature)
-        ),
-        reactiveUtils.watch(
-          () => !!view.popup?.visible,
-          (visible: boolean) => {
-            if (!visible) {
-              popupOpenedByWidgetRef.current = false
-              selectedFeatureRef.current = null
-              restorePopupPresentation()
-              clearHighlight()
-            }
-          }
-        )
-      )
-    }
+    // No popup element: the Experience Builder 1.22 Map widget always creates
+    // one (popupComponentEnabled), so there is no deprecated view.popup watch.
+    debugLog('popup element not available; selection tracking skipped')
   }
 
   const attachClickListener = (): boolean => {
@@ -2532,8 +2537,6 @@ const Widget = (props: WidgetProps): React.ReactElement => {
     clickDetachRef.current = null
     popupDetachRef.current?.()
     popupDetachRef.current = null
-    legacyWatchHandlesRef.current.forEach(handle => handle?.remove?.())
-    legacyWatchHandlesRef.current = []
     selectedFeatureRef.current = null
     restorePopupOwnership()
     clearHighlight()
@@ -2860,7 +2863,7 @@ const Widget = (props: WidgetProps): React.ReactElement => {
         closeLabel={t('close')}
       />
 
-      {!mapSelected && <div className='fi-msg fi-error'>{nls('noMap')}</div>}
+      {!mapSelected && <div className='fi-msg fi-error' role='alert'>{nls('noMap')}</div>}
 
       {mapSelected && popupMode && !popupFallback && !loading && !error && !warning && (
         <div className='fi-msg fi-hint'>{nls('popupModeHint')}</div>
@@ -2872,12 +2875,12 @@ const Widget = (props: WidgetProps): React.ReactElement => {
 
       {loading && <Loading type={LoadingType.Secondary} />}
 
-      {!loading && error && <div className='fi-msg fi-error'>{error}</div>}
+      {!loading && error && <div className='fi-msg fi-error' role='alert'>{error}</div>}
 
-      {!loading && !error && warning && <div className='fi-msg fi-warning'>{warning}</div>}
+      {!loading && !error && warning && <div className='fi-msg fi-warning' role='status'>{warning}</div>}
 
       {!loading && !error && noResult && !cfg.showNoResultPopup && (
-        <div className='fi-msg'>{cfg.noResultMessage || nls('noResult')}</div>
+        <div className='fi-msg' role='status'>{cfg.noResultMessage || nls('noResult')}</div>
       )}
 
       {(!popupMode || popupFallback) && !loading && !error && hasResult && (

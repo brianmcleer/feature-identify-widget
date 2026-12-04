@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.5 (2026-12-04)
+
+- Esri check against Maps SDK for JavaScript 5.2.0 (the version Experience Builder 1.22 ships).
+- Accessibility: error messages are announced (`role="alert"`); warnings and the no-result note are announced politely (`role="status"`).
+- Language: five data source error messages that could show in the widget were hard-coded English. They now come from the translation file (`errRuntimeDataSource`, `errMapCannotRegister`, `errDataSourceNoLayer`, `errDataSourceNoLayerReturned`, `errLayerNotLinked`). Other languages show English for these until the next localize run.
+- Popups: the widget now takes over map clicks with `mapComponent.popupDisabled` (Maps SDK 5.2 deprecates `view.popupEnabled`). The value it finds is restored when the widget closes or leaves popup mode, and is never forced on. Every popup the widget opens lifts the switch for that moment only. `view.popupEnabled`, `view.openPopup` and `view.closePopup` are used only when the map has no map component. Switching maps gives the previous map its own value back.
+- Popups: removed the deprecated `view.popup` fallbacks (open, close, no-result popup, and the selection watch). The Experience Builder 1.22 Map widget always provides the popup component, so these never ran. `esri/core/reactiveUtils` is no longer loaded.
+- Titles: configured layers without a title field or title expression now follow Esri's order: service popup title (with `{FIELD}` tokens filled), first attribute table column, label field, display field, object id. The layer name is still the last fallback. Title sources are read once when the layer loads, so the widget's own popup template never feeds back into later titles.
+- Settings: the layer test's "HTTP <status>" and "service error" messages come from the translation file (`testHttpStatus`, `testServiceError`).
+- Docs: README requirements name Experience Builder 1.22.
+
 ## 1.3.4 (2026-11-25)
 
 - Fixed: placed as a hidden 0 x 0 widget, Feature Identify showed a small white square with a help button in the corner of the map. Experience Builder gives every layout item a 16 x 16 px minimum, so the widget now draws nothing of its own (no background, shadow, help button, first-run hint or messages) when its box is under 40 px wide or tall. Map clicks, popups and the diagnostic overlay work as before.

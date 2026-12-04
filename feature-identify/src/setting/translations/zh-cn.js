@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "警告: 层没有列出查询能力 。",
         testFailed: "测试失败 :",
         testTimeout: "服务没有及时回复。",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "端口 {port} 是一个直接的 ArcGIS 服务器端口。 通常无法从电话或网络之外取得。 在标准端口使用Web适配器 URL.",
         lintHttp: "该URL使用http. 在 https 上服务的应用程序无法装入 。",
         lintInvalid: "这不是有效的 URL 。",

@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Avís: la capa no llista la capacitat de consulta.",
         testFailed: "Ha fallat la prova:",
         testTimeout: "El servei no respon en el temps.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Port {port} és un port directe del servidor ArcGIS. Normalment no es pot contactar amb telèfons ni fora de la xarxa. Usa l' URL d' adaptador web al port estàndard.",
         lintHttp: "L' URL usa http. L'Apps va servir sobre https no el pot carregar.",
         lintInvalid: "Aquest no és un URL vàlid.",

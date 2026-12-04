@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "คําเตือน: เลเยอร์ไม่ได้แสดงรายการความสามารถในการสืบค้น",
         testFailed: "การทดสอบล้มเหลว:",
         testTimeout: "การ รับ ใช้ ไม่ ได้ ตอบ สนอง ทัน เวลา.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "พอร์ต {port} เป็นพอร์ตเซิร์ฟเวอร์อาร์จีไอเอสโดยตรง ปกติ จะ ไม่ สามารถ ติด ต่อ โทรศัพท์ หรือ นอก เครือ ข่าย. ใช้ที่อยู่ URL ที่ปรับเว็บบนพอร์ตมาตรฐาน",
         lintHttp: "ที่อยู่ URL ใช้ http. Apps ให้บริการมากกว่า https ไม่สามารถโหลดได้",
         lintInvalid: "นี่เป็นที่อยู่ URL ไม่ถูกต้อง",

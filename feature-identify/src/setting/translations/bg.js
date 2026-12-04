@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Внимание: слойът не изброява способността за запитване.",
         testFailed: "Неуспешно изпитване:",
         testTimeout: "Службата не отговори навреме.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Порт {port} е директен порт на ArcGIS сървър. Обикновено не може да бъде достигнато от телефони или извън мрежата ви. Използвайте уеб адаптора URL на стандартния порт.",
         lintHttp: "URL използва http. Приложенията, обслужвани над https не могат да го заредят.",
         lintInvalid: "Това не е валиден URL.",

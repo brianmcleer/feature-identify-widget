@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "警告: レイヤーはクエリの機能をリストしません。",
         testFailed: "失敗するテスト:",
         testTimeout: "サービスは時間内に応答しなかった。",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "ポートレート {port} 直接 ArcGIS Server ポートです。 通常、電話やネットワークの外からアクセスできません。 標準ポートにWeb Adaptor URLを使用します。",
         lintHttp: "URL は http を使用します。 https で提供されているアプリは読み込みません。",
         lintInvalid: "これは有効なURLではありません。",

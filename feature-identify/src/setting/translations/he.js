@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "אזהרה: השכבה אינה מפרטת את יכולת השאילתות.",
         testFailed: "הניסוי נכשל:",
         testTimeout: "השירות לא הגיב בזמן.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "הנמל Port {port} נמל ראשי של ArcGIS Server. בדרך כלל לא ניתן להגיע מטלפונים או מחוץ לרשת. השתמש בכתובת Web Fitor על הנמל הסטנדרטי.",
         lintHttp: "כתובת URL משתמשת. אפליקציות המוגשות ב-https אינן יכולות לטעון זאת.",
         lintInvalid: "זה לא כתובת URL תקפה.",

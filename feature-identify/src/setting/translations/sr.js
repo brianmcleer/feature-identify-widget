@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Upozorenje: sloj ne navodi sposobnost ispitivanja.",
         testFailed: "Test nije uspeo:",
         testTimeout: "Služba nije odgovorila na vreme.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Port {port} je direktan ArcGIS Server port. Obično se ne može dobiti sa telefona ili izvan vaše mreže. Koristite Web Adaptor URL na standardnom portu.",
         lintHttp: "URL koristi http. Aplikacije servirane preko https ne mogu da ga učitaju.",
         lintInvalid: "Ovo nije valjani URL.",

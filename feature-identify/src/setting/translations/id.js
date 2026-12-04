@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Peringatan: Lapisan tidak daftar kemampuan Query.",
         testFailed: "Uji gagal:",
         testTimeout: "layanan tidak merespon dalam waktu.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Port {port} adalah port server ArcGIS langsung. Biasanya tidak bisa dihubungi dari ponsel atau di luar jaringan Anda. Gunakan URL Adaptor Web pada port standar.",
         lintHttp: "URL menggunakan http. Apps disajikan di atas https tidak dapat memuat itu.",
         lintInvalid: "Ini bukan URL yang valid.",

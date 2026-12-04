@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Įspėjimas: sluoksnis nenurodo užklausos galimybės.",
         testFailed: "Bandymas nepavyko:",
         testTimeout: "paslauga laiku neatsakė.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Uostas {port} yra tiesioginis ArcGIS serverio prievadas. Jos paprastai negalima pasiekti telefonu ar už tinklo ribų. Naudoti Web Adaptor URL standartiniame prievade.",
         lintHttp: "URL naudoja http. Apps patiekiama per https negali įkelti jį.",
         lintInvalid: "Tai neteisingas URL.",

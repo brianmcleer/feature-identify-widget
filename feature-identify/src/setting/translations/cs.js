@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Upozornění: vrstva neuvádí funkci dotazu.",
         testFailed: "Zkouška selhala:",
         testTimeout: "služba nereagovala včas.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Přístav {port} je přímý port Arcgis Server. Obvykle se k němu nelze dostat z telefonů nebo mimo vaši síť. Použijte URL webového adaptéru na standardním portu.",
         lintHttp: "URL používá http. Aplikace podávané přes https jej nemohou načíst.",
         lintInvalid: "Toto není platné URL.",

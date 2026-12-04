@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Avertissement : le calque ne liste pas la capacité de requête.",
         testFailed: "L'essai a échoué:",
         testTimeout: "le service n'a pas répondu à temps.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Port {port} est un port ArcGIS Server direct. Il ne peut généralement pas être atteint à partir de téléphones ou en dehors de votre réseau. Utilisez l'URL de l'adaptateur Web sur le port standard.",
         lintHttp: "L'URL utilise http. Les applications servies sur https ne peuvent pas les charger.",
         lintInvalid: "Ce n'est pas une URL valide.",

@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Atenție: stratul nu enumeră capacitatea de interogare.",
         testFailed: "Încercarea a eșuat:",
         testTimeout: "serviciul nu a răspuns la timp.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Port {port} este un port direct al serverului ArcGIS. De obicei nu poate fi contactat de la telefoane sau în afara reţelei. Utilizați URL-ul Adaptor Web pe portul standard.",
         lintHttp: "URL- ul utilizează http. Aplicațiile servite peste https nu pot încărca.",
         lintInvalid: "Acesta nu este un URL valid.",

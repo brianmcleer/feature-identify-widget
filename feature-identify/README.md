@@ -45,6 +45,7 @@ For each click the widget:
 - Selected-feature highlighting with a configurable transparent-fill outline.
 - Field aliases, coded-value descriptions, date formatting, hyperlinks, title fields, and hidden fields for configured REST results.
 - Custom Arcade title expressions, scalar row expressions, and full Popup Element expressions.
+- When a configured layer has no title field or title expression set, the title follows Esri's order: the service popup title, the first attribute table column, the label field, the display field, then the object id.
 - XML configuration export and import (version 3 format; version 1 and 2 files still import and are converted to per-layer settings).
 - English and Spanish user interface strings.
 - Legacy panel display mode for configured-layer-only workflows.
@@ -52,8 +53,8 @@ For each click the widget:
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition 1.21.
-- Node.js 22 or newer for Experience Builder 1.21. Esri recommends Node.js 24.
+- ArcGIS Experience Builder Developer Edition 1.22.
+- Node.js 22 or newer for Experience Builder 1.22. Esri recommends Node.js 24.
 - A 2D or 3D Map widget selected in Feature Identify settings.
 - Configured REST endpoints must end in a numeric layer ID, such as `/MapServer/0` or `/FeatureServer/2`.
 - Configured layers must allow the Query operation.

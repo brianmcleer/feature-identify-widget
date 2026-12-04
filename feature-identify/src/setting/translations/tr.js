@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Uyarı: katman, Sorgu yeteneğini listelemez.",
         testFailed: "Test başarısız oldu:",
         testTimeout: "Hizmet zamanında cevap vermedi.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Port Port {port} Doğrudan bir ArcGIS Server limanıdır. Genellikle telefonlardan veya ağınızın dışında ulaşılamaz. Web Adaptor URL'yi standart limanda kullanın.",
         lintHttp: "URL http kullanıyor. https üzerinde servis edilen uygulamalar onu yükleyemez.",
         lintInvalid: "Bu geçerli bir URL değil.",

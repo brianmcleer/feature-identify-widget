@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Предупреждение: слой не перечисляет возможности запроса.",
         testFailed: "Тест провалился:",
         testTimeout: "Служба вовремя не ответила.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Порт {port} Прямой порт ArcGIS Server. Обычно его нельзя получить с телефона или за пределами вашей сети. Используйте URL-адрес веб-адаптера на стандартном порту.",
         lintHttp: "URL использует http. Приложения, обслуживаемые через https, не могут загрузить его.",
         lintInvalid: "Это не действительный URL.",

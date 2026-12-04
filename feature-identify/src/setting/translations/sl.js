@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Opozorilo: plast ne navaja zmožnosti poizvedbe.",
         testFailed: "Preskus ni uspel:",
         testTimeout: "služba se ni odzvala pravočasno.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Vrata {port} je neposredno ArcGIS Server vrata. Običajno ga ni mogoče doseči s telefoni ali izven vašega omrežja. Uporabite URL spletnega adapterja na standardnih vratih.",
         lintHttp: "URL uporablja http. Aplikacije, ki se strežejo preko https ne morejo naložiti.",
         lintInvalid: "To ni veljaven URL.",

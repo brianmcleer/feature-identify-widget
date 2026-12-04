@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Atenção: a camada não lista a capacidade de Consulta.",
         testFailed: "Falha no teste:",
         testTimeout: "o serviço não respondeu a tempo.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Porto {port} é uma porta ArcGIS Server direta. Geralmente não pode ser alcançado a partir de telefones ou fora da sua rede. Use o URL do Adaptador Web na porta padrão.",
         lintHttp: "O URL usa http. Apps servidos sobre https não podem carregá-lo.",
         lintInvalid: "Este não é um URL válido.",

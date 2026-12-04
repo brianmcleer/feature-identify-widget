@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Figyelem: a réteg nem sorolja fel a lekérdezési képességet.",
         testFailed: "A vizsgálat nem sikerült:",
         testTimeout: "a szolgálat nem válaszolt időben.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Kikötő {port} közvetlen ArcGIS szerver port. Általában nem érhető el telefonon vagy a hálózaton kívül. Használja a Web Adaptor URL a standard port.",
         lintHttp: "Az URL http-t használ. A https felett szolgáló alkalmazások nem tudják betölteni.",
         lintInvalid: "Ez nem érvényes URL.",

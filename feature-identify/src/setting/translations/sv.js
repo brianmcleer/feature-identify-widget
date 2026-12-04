@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Varning: lagret listar inte Query-kapaciteten.",
         testFailed: "Test misslyckades:",
         testTimeout: "Tjänsten svarade inte i tid.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Port Port Port Port {port} är en direkt ArcGIS Server-port. Det kan vanligtvis inte nås från telefoner eller utanför ditt nätverk. Använd webbadaptor URL på standardporten.",
         lintHttp: "URL använder http. Appar som serveras över https kan inte ladda den.",
         lintInvalid: "Detta är inte en giltig URL.",

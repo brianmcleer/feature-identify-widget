@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Warnung: Die Ebene listet die Abfragefähigkeit nicht auf.",
         testFailed: "Test fehlgeschlagen:",
         testTimeout: "Der Dienst reagierte nicht rechtzeitig.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Hafen {port} ist ein direkter ArcGIS Server Port. Es kann normalerweise nicht von Telefonen oder außerhalb Ihres Netzwerks erreicht werden. Verwenden Sie die Web Adapter URL auf dem Standard-Port.",
         lintHttp: "Die URL verwendet http. Apps, die über https bereitgestellt werden, können sie nicht laden.",
         lintInvalid: "Dies ist keine gültige URL.",

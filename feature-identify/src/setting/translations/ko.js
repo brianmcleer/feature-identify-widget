@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "경고: 층은 Query 기능을 나열하지 않습니다.",
         testFailed: "테스트 실패:",
         testTimeout: "서비스는 시간에 응답하지 않았다.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "항구 항구 {port} 직접 ArcGIS 서버 포트입니다. 그것은 일반적으로 전화 또는 네트워크 외부에서 도달 할 수 없습니다. 표준 포트에서 웹 어댑터 URL을 사용하십시오.",
         lintHttp: "URL은 http를 사용합니다. HTTPS를 통해 제공되는 앱은로드 할 수 없습니다.",
         lintInvalid: "이것은 유효한 URL이 아닙니다.",

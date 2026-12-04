@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Cảnh báo: lớp không liệt kê khả năng truy vấn.",
         testFailed: "Lỗi thử ra:",
         testTimeout: "không đáp ứng kịp thời.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Cổng {port} là cổng máy chủ ArcGIS trực tiếp. Thường thì không thể lấy nó từ điện thoại hoặc bên ngoài mạng lưới của bạn. Dùng URL thích nghi Web trên cổng chuẩn.",
         lintHttp: "URL dùng http. Ứng dụng phục vụ trên https không thể nạp nó.",
         lintInvalid: "Đây không phải là một URL hợp lệ.",

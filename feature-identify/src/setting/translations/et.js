@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Hoiatus: kiht ei loetle päringu võimalust.",
         testFailed: "Test nurjus:",
         testTimeout: "talitus ei vastanud õigeaegselt.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Port {port} ArcGIS Serveri otseport. Tavaliselt ei saa seda telefonist või väljaspool võrku. Kasutage veebiadaptori URL-i standardses pordis.",
         lintHttp: "URL kasutab http. Rakendused, mida teenindatakse üle https, ei saa seda laadida.",
         lintInvalid: "See ei ole korrektne URL.",

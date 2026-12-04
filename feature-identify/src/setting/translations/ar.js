@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "تحذير: طبقة لا تُدرج قدرة (كوراي)",
         testFailed: "فشل الاختبار:",
         testTimeout: "ولم ترد الخدمة في الوقت المناسب.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "الميناء {port} مرفأ (آرك جي) المباشر عادة لا يمكن الوصول إليها من الهواتف أو خارج شبكتك إستخدمي \"أدابتور\" على المرفأ العادي",
         lintHttp: "The URL uses http. لا يمكن تحميله",
         lintInvalid: "This is not a valid URL.",

@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Попередження: шар не містить можливості запиту.",
         testFailed: "Тест не вдалося:",
         testTimeout: "Служба не відповіла вчасно.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Портфоліо {port} є прямим портом ArcGIS Server. Як правило, не можна дістатися з телефонів або за межами мережі. Використовуйте URL-адресу веб-адаптора на стандартному порту.",
         lintHttp: "URL-адреса використовує HTTP. Програми, які подаються на веб-сайті, не можуть завантажувати його.",
         lintInvalid: "Це не дійсний URL.",

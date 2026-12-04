@@ -39,6 +39,8 @@ export default {
   testNoQuery: 'Warning: the layer does not list the Query capability.',
   testFailed: 'Test failed:',
   testTimeout: 'the service did not respond in time.',
+  testHttpStatus: 'the service returned HTTP {status}.',
+  testServiceError: 'the service returned an error.',
   lintPort: 'Port {port} is a direct ArcGIS Server port. It usually cannot be reached from phones or outside your network. Use the Web Adaptor URL on the standard port.',
   lintHttp: 'The URL uses http. Apps served over https cannot load it.',
   lintInvalid: 'This is not a valid URL.',

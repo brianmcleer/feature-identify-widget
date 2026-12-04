@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Προειδοποίηση: το στρώμα δεν περιλαμβάνει την ικανότητα ερωτήματος.",
         testFailed: "Αποτυχία δοκιμής:",
         testTimeout: "η υπηρεσία δεν ανταποκρίθηκε εγκαίρως.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Θύρα {port} είναι μια άμεση θύρα ArcGIS Server. Συνήθως δεν μπορείτε να το βρείτε από τηλέφωνα ή εκτός δικτύου. Χρησιμοποιήστε το URL του προσαρμογέα ιστού στην τυπική θύρα.",
         lintHttp: "Το URL χρησιμοποιεί το http. Οι εφαρμογές σερβίρονται πάνω από το https δεν μπορούν να το φορτώσουν.",
         lintInvalid: "Αυτό δεν είναι έγκυρο URL.",

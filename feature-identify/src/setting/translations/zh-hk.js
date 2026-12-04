@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "警告: 層面未列出查詢能力 。",
         testFailed: "測試失敗 :",
         testTimeout: "服務未及时回應。",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "端口 {port} 是個直接的 ArcGIS 伺服器端口 。 通常無法從手機或您的網絡外接通它 。 在標準端口使用 Web 适应器 URL 。",
         lintHttp: "URL使用 http. 在 https 上傳的應用程式無法載入 。",
         lintInvalid: "這不是有效的網址 。",

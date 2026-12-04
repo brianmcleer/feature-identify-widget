@@ -211,9 +211,9 @@ const Setting = (props: SettingProps): React.ReactElement => {
     const timer = setTimeout(() => controller.abort(), timeoutMs)
     try {
       const response = await fetch(url, { signal: controller.signal, credentials: 'include' })
-      if (!response.ok) throw new Error(`HTTP ${response.status}`)
+      if (!response.ok) throw new Error(nls('testHttpStatus').replace('{status}', String(response.status)))
       const json = await response.json()
-      if (json?.error) throw new Error(String(json.error.message || json.error.code || 'service error'))
+      if (json?.error) throw new Error(String(json.error.message || json.error.code || nls('testServiceError')))
       return json
     } finally {
       clearTimeout(timer)

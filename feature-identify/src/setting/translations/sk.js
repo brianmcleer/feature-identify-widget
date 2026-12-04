@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Upozornenie: Vrstva neobsahuje zoznam možností otázky.",
         testFailed: "Skúška zlyhala:",
         testTimeout: "služba nereagovala včas.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Prístav {port} je priamy port ArcGIS servera. Zvyčajne sa to nedá dosiahnuť z telefónov alebo mimo siete. Použite URL webového adaptéra na štandardnom porte.",
         lintHttp: "URL používa http. Aplikácie podávané cez https ju nemôžu načítať.",
         lintInvalid: "Toto nie je platná URL.",

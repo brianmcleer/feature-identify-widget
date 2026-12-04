@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Advarsel: lag ikke liste forespørgsel kapacitet.",
         testFailed: "Test mislykkedes:",
         testTimeout: "Tjenesten reagerede ikke i tide.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Port {port} er en direkte ArcGIS Server port. Det kan normalt ikke nås fra telefoner eller uden for dit netværk. Brug Web Adaptor URL på standardporten.",
         lintHttp: "URL 'en bruger http. Apps serveret over https kan ikke indlæse det.",
         lintInvalid: "Dette er ikke en gyldig URL.",

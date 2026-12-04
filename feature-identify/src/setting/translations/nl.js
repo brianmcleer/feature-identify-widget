@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Waarschuwing: de laag bevat de optie Query niet.",
         testFailed: "Test mislukt:",
         testTimeout: "de dienst reageerde niet op tijd.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Haven {port} is een directe ArcGIS Server poort. Het kan meestal niet worden bereikt via telefoons of buiten uw netwerk. Gebruik de webadapter URL op de standaard poort.",
         lintHttp: "De URL gebruikt http. Apps geserveerd via https kan het niet laden.",
         lintInvalid: "Dit is geen geldige URL.",

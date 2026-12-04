@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Attenzione: lo strato non elenca la funzionalità Query.",
         testFailed: "Prova fallito:",
         testTimeout: "il servizio non ha risposto in tempo.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Porto {port} è una porta diretta del server ArcGIS. Di solito non può essere raggiunto da telefoni o al di fuori della rete. Utilizzare l'URL Web Adaptor sulla porta standard.",
         lintHttp: "L'URL utilizza http. Le app servite su https non possono caricarlo.",
         lintInvalid: "Questo non è un URL valido.",

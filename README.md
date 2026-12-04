@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/github/license/brianmcleer/feature-identify-widget)](LICENSE) [![Release](https://img.shields.io/github/v/release/brianmcleer/feature-identify-widget?display_name=tag)](https://github.com/brianmcleer/feature-identify-widget/releases) [![Issues](https://img.shields.io/github/issues/brianmcleer/feature-identify-widget)](https://github.com/brianmcleer/feature-identify-widget/issues)
 
-Repository for the Feature Identify custom widget for ArcGIS Experience Builder Developer Edition 1.21.
+Repository for the Feature Identify custom widget for ArcGIS Experience Builder Developer Edition 1.22.
 
 Feature Identify coordinates native web map popups and one or more REST-only identify layers so a single map click produces one predictable popup, with duplicate removal, native popup data actions on configured REST results, and on-screen diagnostics for troubleshooting on any device. The full feature list, requirements, and install steps are in the widget-level README inside the `feature-identify` folder, which is what ships in each release zip.
 

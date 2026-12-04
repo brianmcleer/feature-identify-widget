@@ -43,6 +43,8 @@ System.register([], function (e) {
         testNoQuery: "Varoitus: kerros ei luettele kyselyn ominaisuuksia.",
         testFailed: "Testi epäonnistui:",
         testTimeout: "palvelu ei vastannut ajoissa.",
+        testHttpStatus: "the service returned HTTP {status}.",
+        testServiceError: "the service returned an error.",
         lintPort: "Satama {port} on suora ArcGIS Server -portti. Sitä ei yleensä voi tavoittaa puhelimista tai verkon ulkopuolelta. Käytä Web Adaptorin URL- osoitetta standardiportissa.",
         lintHttp: "URL käyttää http: tä. Apps palvellut yli https://liss ei voi ladata sitä.",
         lintInvalid: "Tämä ei ole voimassa oleva URL.",
