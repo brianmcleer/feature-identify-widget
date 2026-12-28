@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.6 (2026-12-28)
+
+- Accessibility (WCAG 2.4.4): the default link text is now "Open link" (it was "Click here for more info."). Existing widgets keep the link text saved in their settings.
+
 ## 1.3.5 (2026-12-04)
 
 - Esri check against Maps SDK for JavaScript 5.2.0 (the version Experience Builder 1.22 ships).

@@ -144,7 +144,7 @@ export const defaultConfig: Config = {
   titleExpression: '',
   excludedFields: DEFAULT_EXCLUDED_FIELDS,
   expressions: [],
-  linkText: 'Click here for more info.',
+  linkText: 'Open link',
   outlineColor: '#00ffff',
   outlineWidth: 2,
   noResultMessage: 'No feature found at that location.',

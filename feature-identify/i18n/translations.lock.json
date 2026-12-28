@@ -88,16 +88,16 @@
       },
       "locales": {
         "ar": {
-          "file": "5da02be4cf2c",
+          "file": "53cd70097c09",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -144,6 +144,31 @@
               "t": "ولا يمكن التساؤل عن بعض مصادر البوب. ولا تزال هناك نتائج ناجحة.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "ولا يمكن لبناء الخبرة أن يخلق مصدرا للبيانات لمرحلة ما بعد نقطة النهاية المحددة.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "The active map cannot register the configured endpoint for popup data actions.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "The configured endpoint data source cannot create an ArcGIS layer.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "The configured endpoint data source did not return an ArcGIS layer.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "The configured endpoint layer was not linked to its Experience Builder data source.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(خطأ ضغط)",
@@ -398,16 +423,16 @@
           }
         },
         "bg": {
-          "file": "88053355f1f2",
+          "file": "76b2eaeba0f5",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -454,6 +479,31 @@
               "t": "Някои изскачащи източници не могат да бъдат питани. Все още има успешни резултати.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder не може да създаде източник на данни за runtime за конфигурираната крайна точка.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Активната карта не може да регистрира конфигурираната крайна точка за действия с изскачащи данни.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Конфигурираният източник на данни не може да създаде слой от ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Конфигурираният източник на данни за крайната точка не връща слой от ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Конфигурираният краен слой не е свързан със своя източник на данни за Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(грешка от изразяване)",
@@ -708,16 +758,16 @@
           }
         },
         "bs": {
-          "file": "0bfa1b100eef",
+          "file": "7f877a7f48a7",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -764,6 +814,31 @@
               "t": "Neki skočni izvori nisu mogli biti upitan. Uspješni rezultati su još uvijek prikazani.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Graditelj iskustava nije mogao stvoriti izvor podataka u vrijeme pokretanja za konfiguriranu mjeru ishoda.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktivna mapa ne može registrovati konfigurisani ishod za iskačuće akcije podataka.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Podešeni izvor podataka ishoda ne može stvoriti ArcGIS sloj.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Podešeni izvor podataka ishoda nije vratio ArcGIS sloj.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Podešeni sloj ishoda nije bio povezan sa izvorom podataka Iskustva Graditelja.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(Izraz greška)",
@@ -1018,16 +1093,16 @@
           }
         },
         "ca": {
-          "file": "cb4b89383a84",
+          "file": "001c5e7927e0",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1074,6 +1149,31 @@
               "t": "No s' han pogut consultar algunes fonts emergents. Encara es mostren resultats amb èxit.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "El constructor d' experiència no ha pogut crear una font de dades en temps d' execució per al punt d' acabament configurat.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "El mapa actiu no pot registrar el punt d' acabament configurat per a accions de dades emergents.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "La font de dades del final configurada no pot crear una capa ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "La font de dades del final configurada no ha retornat una capa ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "La capa final configurada no s' ha enllaçat a la seva font de dades de construcció d' experiència.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(Error d' expressió)",
@@ -1328,16 +1428,16 @@
           }
         },
         "cs": {
-          "file": "11c9e3b1d4ba",
+          "file": "2abd6208b23c",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1384,6 +1484,31 @@
               "t": "Některé pop up zdroje nemohli být dotazováni. Stále jsou zobrazeny úspěšné výsledky.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Zkušenosti Builder nemohl vytvořit runtime zdroj dat pro nakonfigurovaný koncový bod.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktivní mapa nemůže zaregistrovat nakonfigurovaný cílový parametr pro vyskakovací datové akce.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Nakonfigurovaný cílový zdroj dat nemůže vytvořit vrstvu ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Nakonfigurovaný cílový zdroj dat nevrací vrstvu ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Nakonfigurovaná cílová vrstva nebyla spojena se zdrojem dat společnosti Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(chyba výrazu)",
@@ -1638,16 +1763,16 @@
           }
         },
         "da": {
-          "file": "0a09013e7a21",
+          "file": "c243196f746d",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1694,6 +1819,31 @@
               "t": "Nogle popup kilder kunne ikke spørges. Resultaterne er stadig vellykkede.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Erfaring Builder kunne ikke oprette en runtime datakilde til det indstillede endpoint.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Det aktive kort kan ikke registrere det indstillede endepunkt for popop- datahandlinger.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Den konfigurerede endpoint datakilde kan ikke oprette et ArcGIS lag.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Den konfigurerede endpoint datakilde returnerede ikke et ArcGIS lag.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Det konfigurerede endpoint lag var ikke knyttet til sin Experience Builder datakilde.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(udtryksfejl)",
@@ -1948,16 +2098,16 @@
           }
         },
         "de": {
-          "file": "5160c630d91b",
+          "file": "fb07745bdb64",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2004,6 +2154,31 @@
               "t": "Einige Popup-Quellen konnten nicht abgefragt werden. Erfolgreiche Ergebnisse werden immer noch gezeigt.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Der Experience Builder konnte keine Laufzeitdatenquelle für den konfigurierten Endpunkt erstellen.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Die aktive Karte kann den konfigurierten Endpunkt für Popup-Datenaktionen nicht registrieren.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Die konfigurierte Endpunktdatenquelle kann keine ArcGIS-Schicht erzeugen.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Die konfigurierte Endpunktdatenquelle hat keine ArcGIS-Schicht zurückgegeben.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Die konfigurierte Endpunktschicht war nicht mit der Datenquelle Experience Builder verknüpft.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(Ausdrucksfehler)",
@@ -2258,16 +2433,16 @@
           }
         },
         "el": {
-          "file": "a8b0e7930710",
+          "file": "9a7c822ff3c4",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2314,6 +2489,31 @@
               "t": "Μερικές αναδυόμενες πηγές δεν μπορούσαν να τεθούν υπό αμφισβήτηση. Τα επιτυχή αποτελέσματα εξακολουθούν να εμφανίζονται.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Το Experience Builder δεν μπόρεσε να δημιουργήσει μια πηγή δεδομένων runtime για το ρυθμισμένο τελικό σημείο.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Ο ενεργός χάρτης δεν μπορεί να εγγράψει το ρυθμισμένο τελικό σημείο για τις ενέργειες αναδυόμενων δεδομένων.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Η ρυθμισμένη πηγή δεδομένων τελικού σημείου δεν μπορεί να δημιουργήσει ένα στρώμα ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Η ρυθμισμένη πηγή δεδομένων τελικού σημείου δεν επέστρεψε ένα στρώμα ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Το ρυθμισμένο επίπεδο τελικού σημείου δεν συνδέθηκε με την πηγή δεδομένων Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(εκφραστικό σφάλμα)",
@@ -2568,16 +2768,16 @@
           }
         },
         "es": {
-          "file": "0a4b2cd4689c",
+          "file": "698347c92098",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2624,6 +2824,31 @@
               "t": "Algunas fuentes emergentes no pueden ser consultadas. Todavía se muestran resultados exitosos.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder no pudo crear una fuente de datos de tiempo de ejecución para el endpoint configurado.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "El mapa activo no puede registrar el punto final configurado para las acciones de datos popup.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "La fuente de datos configurada no puede crear una capa ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "La fuente de datos de endpoint configurada no devolvió una capa de ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "La capa terminal configurada no estaba vinculada a su fuente de datos Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "( error de expresión)",
@@ -2878,16 +3103,16 @@
           }
         },
         "et": {
-          "file": "17f36815a9dd",
+          "file": "7d0b07bf4933",
           "counts": {
             "esri": 14,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2934,6 +3159,31 @@
               "t": "Mõnedest hüpikaknaallikatest ei olnud võimalik pärida. Edukaid tulemusi on veel näha.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder ei suutnud seadistatud lõpp-punktile luua käitusaja andmeallikat.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktiivsel kaardil ei saa registreerida hüpikandmete toimingute seadistatud lõpp-punkti.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Seadistatud lõpp-punkti andmeallikas ei saa luua ArcGIS-kihti.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Seadistatud lõpp-punkti andmeallikas ei tagastanud ArcGIS-kihti.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Konfigureeritud lõpp-punkti kiht ei olnud seotud selle Experience Builderi andmeallikaga.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(väljendusviga)",
@@ -3188,16 +3438,16 @@
           }
         },
         "fi": {
-          "file": "142fa877276b",
+          "file": "ef5eec47c58c",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3244,6 +3494,31 @@
               "t": "Joitakin ponnahdusikkunoiden lähteitä ei voitu kysyä. Onnistuneet tulokset ovat edelleen nähtävissä.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Kokemus Builder ei voinut luoda runtime-tietolähdettä määritettyä päätepistettä varten.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktiivinen kartta ei voi rekisteröidä määritettyä päätepistettä ponnahdusikkunan datatoiminnoille.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Määritelty päätepistetietolähde ei voi luoda ArcGIS-kerrosta.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Määritelty päätepistetietolähde ei palauttanut ArcGIS-kerrosta.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Konfiguroitu päätepistekerros ei ollut yhteydessä Experience Builder -tietolähteeseen.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(ilmausvirhe)",
@@ -3498,16 +3773,16 @@
           }
         },
         "fr": {
-          "file": "b7ee142bfdd0",
+          "file": "290c580f9dd3",
           "counts": {
             "esri": 14,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 60,
+            "machine": 65,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3554,6 +3829,31 @@
               "t": "Il n'a pas été possible de s'interroger sur certaines sources. Les résultats obtenus sont encore visibles.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder n'a pas pu créer de source de données d'exécution pour le paramètre configuré.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "La carte active ne peut pas enregistrer le paramètre configuré pour les actions de données contextuelles.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "La source de données d'extrémité configurée ne peut pas créer une couche ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "La source de données du paramètre configurée n'a pas renvoyé de couche ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "La couche de paramètre configurée n'était pas liée à sa source de données Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(erreur d'expression)",
@@ -3813,16 +4113,16 @@
           }
         },
         "he": {
-          "file": "4ba8849992cf",
+          "file": "2cdb249de068",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3869,6 +4169,31 @@
               "t": "מקורות פופאפ לא יכולים להיות מודאגים. תוצאות מוצלחות עדיין מוצגות.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "יוצר ניסיון לא יכול ליצור מקור נתונים בזמן ריצה עבור נקודת קצה מוגדרת.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "המפה הפעילה אינה יכולה לרשום את נקודת הקצה המוגדרת עבור פעולות נתונים של פופאפ.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "מקור הנתונים של נקודות קצה מוגדר לא יכול ליצור שכבת ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "מקור הנתונים של Endpoint לא החזיר שכבת ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "שכבת נקודות הקצה הקבועה לא הייתה קשורה למקור הנתונים של יוצר הניסיון שלה.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(שגיאה ביטוי)",
@@ -4123,16 +4448,16 @@
           }
         },
         "hr": {
-          "file": "25bb79ca5f0b",
+          "file": "7f6080baff72",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -4179,6 +4504,31 @@
               "t": "Neki skočni izvori nisu mogli biti upitan. Uspješni rezultati su još uvijek prikazani.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Iskustvo Graditelj nije mogao stvoriti izvor podataka iz vremena pokretanja za konfiguriranu mjeru ishoda.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktivna karta ne može registrirati konfiguriranu mjeru ishoda za skočne radnje podataka.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Konfigurirani izvor ishoda podataka ne može stvoriti ArcGIS sloj.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Konfigurirani ishodni izvor podataka nije vratio ArcGIS sloj.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Konfigurirani sloj ishoda nije bio povezan s izvorom podataka Iskustvenog graditelja.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(Izraz pogreška)",
@@ -4433,16 +4783,16 @@
           }
         },
         "hu": {
-          "file": "436c131e8e1e",
+          "file": "60817fe65290",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -4489,6 +4839,31 @@
               "t": "Néhány popup forrást nem lehetett megkérdőjelezni. A sikeres eredmények még mindig láthatók.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "A Tapasztalat Építő nem tudott futásidejű adatforrást létrehozni a konfigurált végponthoz.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Az aktív térkép nem tudja regisztrálni a beállított végpontot a popup adatműveletekhez.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "A beállított végpont adatforrás nem képes létrehozni az ArcGIS réteget.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "A konfigurált végpont adatforrás nem adott vissza egy ArcGIS réteget.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "A konfigurált végpont réteg nem kapcsolódott a Experience Builder adatforrásához.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(kifejezési hiba)",
@@ -4743,16 +5118,16 @@
           }
         },
         "id": {
-          "file": "437ce7c3325d",
+          "file": "6177188dfb59",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -4799,6 +5174,31 @@
               "t": "Beberapa sumber popup tidak dapat dikueri. Hasil sukses masih ditampilkan.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Pembangun Pengalaman tidak dapat membuat sumber data runtime untuk titik akhir yang dikonfigurasi.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Peta aktif tidak dapat mendaftarkan titik akhir yang dikonfigurasi untuk aksi popup data.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Sumber data titik-akhir yang dikonfigurasi tidak dapat membuat sebuah lapis ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Sumber data titik-akhir yang dikonfigurasi tak mengembalikan suatu lapis ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Lapisan titik-akhir yang dikonfigurasi tidak terhubung ke sumber data Pembangun Pengalaman.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(ekspresi error)",
@@ -5053,16 +5453,16 @@
           }
         },
         "it": {
-          "file": "62c0388eeea8",
+          "file": "2adcb3d982e5",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -5109,6 +5509,31 @@
               "t": "Alcune fonti popup non potevano essere interrogate. I risultati positivi sono ancora mostrati.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder non poteva creare una sorgente di dati runtime per l'endpoint configurato.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "La mappa attiva non può registrare il endpoint configurato per le azioni di dati popup.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "La sorgente dati endpoint configurata non può creare uno strato ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "La sorgente di dati endpoint configurata non ha restituito uno strato ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Lo strato endpoint configurato non era collegato alla fonte di dati Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(errore di espressione)",
@@ -5363,16 +5788,16 @@
           }
         },
         "ja": {
-          "file": "058bf9e2c320",
+          "file": "bcca25410627",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -5419,6 +5844,31 @@
               "t": "いくつかのポップアップソースは、クライドできませんでした. 結果は現況です。",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Builder は、設定されたエンドポイントのランタイムデータソースを作成できません。",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "アクティブなマップは、設定されたエンドポイントをポップアップデータアクションに登録できません。",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "設定されたエンドポイントのデータソースは ArcGIS レイヤーを作成できません。",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "設定されたエンドポイントのデータソースは ArcGIS レイヤーを返さない。",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "設定されたエンドポイントレイヤーは、エクスペリエンスビルダーのデータソースにリンクされていない。",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(圧縮エラー)",
@@ -5673,16 +6123,16 @@
           }
         },
         "ko": {
-          "file": "86a26b5ed37c",
+          "file": "a650d0a48505",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -5729,6 +6179,31 @@
               "t": "일부 팝업 소스는 queried 수 없습니다. 성공적인 결과가 여전히 표시됩니다.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder는 구성된 엔드포인트에 대한 런타임 데이터 소스를 만들 수 없습니다.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Active map은 팝업 데이터 작업에 대한 구성된 엔드포인트를 등록할 수 없습니다.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "구성된 엔드포인트 데이터 소스는 ArcGIS 레이어를 만들 수 없습니다.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "구성된 엔드포인트 데이터 소스는 ArcGIS 레이어를 반환하지 않았습니다.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "구성된 엔드포인트 레이어는 Experience Builder 데이터 소스에 연결되지 않았습니다.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(압축 오류)",
@@ -5983,16 +6458,16 @@
           }
         },
         "lt": {
-          "file": "3ec69e846613",
+          "file": "e592ae810911",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -6039,6 +6514,31 @@
               "t": "Kai kurie iššokantys šaltiniai negalėjo būti užklausti. Vis dar rodomi sėkmingi rezultatai.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Patirtis Builder negalėjo sukurti kilimo laiko duomenų šaltinį sukonfigūruota baigtis.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktyvus žemėlapis negali užregistruoti sukonfigūruotos išeities iššokantiems duomenų veiksmams.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Sukonfigūruotas duomenų šaltinis negali sukurti ArcGIS sluoksnio.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Sukonfigūruotas vertinamosios baigties duomenų šaltinis ArcGIS sluoksnio negrįžo.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Sukonfigūruotas vertinamosios baigties sluoksnis nebuvo susietas su jo \"Experience Builder\" duomenų šaltiniu.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(išraiškos klaida)",
@@ -6293,16 +6793,16 @@
           }
         },
         "lv": {
-          "file": "c579b04eb6e6",
+          "file": "5690f5291ec4",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -6349,6 +6849,31 @@
               "t": "Nebija iespējams noskaidrot dažus izlecošos avotus. Veiksmīgi rezultāti joprojām tiek rādīti.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder neizdevās izveidot palaišanas laika datu avotu konfigurētajam parametram.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktīvā karte nevar reģistrēt konfigurēto beigu punktu izlecošām datu darbībām.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Konfigurētais beigu punkta datu avots nevar izveidot ArcGIS slāni.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Konfigurētais beigu punkta datu avots neatgrieza ArcGIS slāni.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Konfigurētais galarezultāta slānis nebija saistīts ar Experience Builder datu avotu.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(izteiksmes kļūda)",
@@ -6603,16 +7128,16 @@
           }
         },
         "no": {
-          "file": "ee5600aac0fb",
+          "file": "86dc5a4e9cf4",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -6659,6 +7184,31 @@
               "t": "Noen popup-kilder kan ikke spørres. Vellykkede resultater er fortsatt vist.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder klarte ikke å opprette en kjøretidsdatakilde for konfigurert endepunkt.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Det aktive kartet kan ikke registrere det konfigurerte endepunktet for popupdatahandlinger.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Den konfigurerte datakilden for endepunkt kan ikke opprette et ArcGIS-lag.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Den konfigurerte datakilde for endepunkt returnerte ikke et ArcGIS-lag.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Det konfigurerte endepunktlaget var ikke koblet til dens Experience Builder datakilde.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(uttrykksfeil)",
@@ -6913,16 +7463,16 @@
           }
         },
         "nl": {
-          "file": "74a850e25695",
+          "file": "9e7b1886d380",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -6969,6 +7519,31 @@
               "t": "Sommige popupbronnen konden niet worden gevraagd. Succesvolle resultaten worden nog steeds getoond.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder kon geen runtime databron maken voor het geconfigureerde eindpunt.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "De actieve kaart kan het geconfigureerde eindpunt voor popup data acties niet registreren.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "De geconfigureerde endpoint data bron kan geen ArcGIS laag aanmaken.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "De geconfigureerde endpoint data bron gaf geen ArcGIS laag terug.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "De geconfigureerde endpointlaag was niet gekoppeld aan de Experience Builder-databron.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(expressiefout)",
@@ -7223,16 +7798,16 @@
           }
         },
         "pl": {
-          "file": "f710e02bc09c",
+          "file": "dec67cdca221",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -7279,6 +7854,31 @@
               "t": "Niektóre źródła nie mogły zostać zapytane. Nadal widoczne są pomyślne wyniki.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Doświadczenia Builder nie mógł utworzyć źródła danych runtime dla skonfigurowanego punktu końcowego.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktywna mapa nie może zarejestrować skonfigurowanego punktu końcowego dla wyskakujących działań dotyczących danych.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Konfigurowane źródło danych nie może utworzyć warstwy ArCGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Konfigurowane źródło danych punktu końcowego nie zwróciło warstwy ArCGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Konfigurowana warstwa końcowa nie była powiązana z jej źródłem danych Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(błąd wyrażenia)",
@@ -7533,16 +8133,16 @@
           }
         },
         "pt-br": {
-          "file": "468898609c39",
+          "file": "897408d3c8b2",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -7589,6 +8189,31 @@
               "t": "Algumas fontes popup não poderiam ser consultadas. Resultados bem sucedidos ainda são mostrados.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "O Experience Builder não pôde criar uma fonte de dados para o endpoint configurado.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "O mapa ativo não pode registrar o endpoint configurado para ações popup de dados.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "A fonte de dados configurada não pode criar uma camada ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "A fonte de dados configurada não devolveu uma camada ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "A camada configurada não estava ligada à fonte de dados do Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(erro de expressão)",
@@ -7843,16 +8468,16 @@
           }
         },
         "pt-pt": {
-          "file": "3afacce9d1f8",
+          "file": "765cc41a057c",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -7899,6 +8524,31 @@
               "t": "Algumas fontes popup não puderam ser consultadas. Os resultados bem sucedidos ainda são mostrados.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "O Experience Builder não pôde criar uma fonte de dados em tempo de execução para o endpoint configurado.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "O mapa ativo não pode registrar o endpoint configurado para as ações de dados de contexto.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "A fonte de dados de endpoint configurada não pode criar uma camada ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "A fonte de dados de endpoint configurada não devolveu uma camada ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "A camada de endpoint configurada não foi ligada à sua fonte de dados Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(erro de expressão)",
@@ -8153,16 +8803,16 @@
           }
         },
         "ro": {
-          "file": "7a3a89406f88",
+          "file": "622784244c60",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -8209,6 +8859,31 @@
               "t": "Unele surse popup nu a putut fi interogat. Rezultatele de succes sunt încă afișate.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder nu a putut crea o sursă de date pentru obiectivul configurat.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Harta activă nu poate înregistra obiectivul configurat pentru acțiunile de date popup.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Sursa de date a obiectivului configurat nu poate crea un strat de ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Sursa de date a obiectivului configurat nu a returnat un strat de ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Stratul final de evaluare configurat nu a fost legat de sursa sa de date Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(eroare de exprimare)",
@@ -8463,16 +9138,16 @@
           }
         },
         "ru": {
-          "file": "345995341d7c",
+          "file": "e95eed5fffb5",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -8519,6 +9194,31 @@
               "t": "Некоторые всплывающие источники не могут быть запрошены. Успешные результаты все еще показывают.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder не смог создать источник данных для сконфигурированной конечной точки.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Активная карта не может зарегистрировать настроенную конечную точку для действий всплывающих данных.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Настроенный конечный источник данных не может создать слой ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Настроенный конечный источник данных не возвращал слой ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Настроенный уровень конечных точек не был связан с источником данных Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(погрешность выражения)",
@@ -8773,16 +9473,16 @@
           }
         },
         "sk": {
-          "file": "afd7ed0ee0a5",
+          "file": "6287c13b23ee",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -8829,6 +9529,31 @@
               "t": "Niektoré popup zdroje nemohli byť pýtať. Úspešné výsledky sa stále ukazujú.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder nemohol vytvoriť zdroj dát pre nastavený koncový bod.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktívna mapa nemôže zaregistrovať nastavený koncový bod pre vyskakovacie dátové akcie.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Nakonfigurovaný koncový zdroj dát nemôže vytvoriť vrstvu ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Nakonfigurovaný koncový dátový zdroj nevrátil vrstvu ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Konfigurovaná cieľová vrstva nebola prepojená s jej zdrojom údajov Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(expresia chyba)",
@@ -9083,16 +9808,16 @@
           }
         },
         "sl": {
-          "file": "ea61838cd984",
+          "file": "6005e775f58b",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -9139,6 +9864,31 @@
               "t": "Nekaterih pojavnih virov ni bilo mogoče preveriti. Uspešni rezultati so še vedno prikazani.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Izdelovalec izkušenj ni mogel ustvariti vira podatkov o času delovanja za konfigurirano končno točko.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktivna karta ne more registrirati nastavljene končne točke za pojavne podatke.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Nastavljen vir podatkov o končni točki ne more ustvariti sloja ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Nastavljen vir podatkov o končni točki ni vrnil plast ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Konfigurirana končna plast ni bila povezana z njenim virom podatkov Experience Builder.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(izrazna napaka)",
@@ -9393,16 +10143,16 @@
           }
         },
         "sr": {
-          "file": "7eb57133497b",
+          "file": "4e5091ed5bb2",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -9449,6 +10199,31 @@
               "t": "Neki skočni izvori nisu mogli biti upitan. Uspešni rezultati su još uvek prikazani.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Iskustvo Graditelj nije mogao da stvori izvor podataka iz runtimea za konfigurisanu krajnju tačku ishoda.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktivna mapa ne može registrovati konfigurisani ishod za skočne radnje podataka.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Konfigurisani ishodni izvor podataka ne može stvoriti ArcGIS sloj.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Konfigurisani ishodni izvor podataka nije vratio ArcGIS sloj.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Konfigurisani krajnji sloj nije bio povezan sa svojim izvorom podataka Iskustvenog graditelja.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(Izražavanje greška)",
@@ -9703,16 +10478,16 @@
           }
         },
         "sv": {
-          "file": "785fa58269e9",
+          "file": "209b695a5d1d",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -9759,6 +10534,31 @@
               "t": "Vissa popup-källor kunde inte vara queried. Framgångsrika resultat visas fortfarande.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder kunde inte skapa en källdatakälla för konfigurerad slutpunkt.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Den aktiva kartan kan inte registrera den konfigurerade slutpunkten för popup-dataåtgärder.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Den konfigurerade endpoint-datakällan kan inte skapa ett ArcGIS-lager.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Den konfigurerade slutpunktsdatakällan returnerade inte ett ArcGIS-lager.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Det konfigurerade slutpunktsskiktet var inte kopplat till sin Experience Builder-datakälla.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(uttrycksfel)",
@@ -10013,16 +10813,16 @@
           }
         },
         "th": {
-          "file": "8e1f3c8e0a85",
+          "file": "cc597b1fc0f7",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -10069,6 +10869,31 @@
               "t": "ไม่สามารถค้นหาแหล่งข้อมูลแบบป๊อปอัปได้ ผล สําเร็จ ยัง คง ปรากฏ ให้ เห็น.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "ตัวสร้างประสบการณ์ไม่สามารถสร้างแหล่งข้อมูลเวลา สําหรับจุดปลายที่ปรับแต่งได้",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "แผนที่ที่แอ็กทีฟไม่สามารถลงทะเบียนจุดสิ้นสุดที่ปรับแต่งสําหรับการกระทําป๊อปอัปข้อมูลได้",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "แหล่งข้อมูลจุดสิ้นสุดที่ปรับแต่งแล้วไม่สามารถสร้างชั้นของ AkGIS ได้",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "แหล่งข้อมูลจุดสิ้นสุดที่ปรับแต่งแล้ว ไม่ได้คืนค่าชั้นของ AcGIS",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "ชั้น ปลาย ของ จุด ที่ กําหนด ไว้ ไม่ ได้ เกี่ยว ข้อง กับ แหล่ง ข้อมูล ที่ มี ประสบการณ์ ใน การ สร้าง.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(การบีบอัดผิดพลาด)",
@@ -10323,16 +11148,16 @@
           }
         },
         "tr": {
-          "file": "a20882a83f4f",
+          "file": "809cd0aad931",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -10379,6 +11204,31 @@
               "t": "Bazı popup kaynakları queried olamazdı. Başarılı sonuçlar hala gösterilir.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Experience Builder, yapılandırılmış uç noktası için bir runtime veri kaynağı oluşturamadı.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Aktif harita popup veri eylemleri için yapılandırılmış uç noktası kayıt edemez.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "yapılandırılmış uç noktası veri kaynağı bir ArcGIS katmanı oluşturamaz.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "yapılandırılmış uç noktası veri kaynağı bir ArcGIS katmanı geri dönmedi.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Yapısal uç noktası, onun Experience Builder veri kaynağı ile bağlantılı değildi.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(İngilizce)",
@@ -10633,16 +11483,16 @@
           }
         },
         "zh-cn": {
-          "file": "09e9aaa2d331",
+          "file": "946861122e07",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -10689,6 +11539,31 @@
               "t": "无法询问一些弹出源 。 仍然显示出成功的结果。",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "经验构建器无法为配置的端点创建运行时间数据源 。",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "活动映射无法为弹出数据动作注册已配置的终点 。",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "配置的端点数据源不能创建ArcGIS层.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "配置的端点数据源没有返回ArcGIS层 。",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "配置的端点层没有与其经验构建器数据源连接.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(表达错误)",
@@ -10943,16 +11818,16 @@
           }
         },
         "uk": {
-          "file": "4f0d49a99af6",
+          "file": "4a6e8cc654f0",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -10999,6 +11874,31 @@
               "t": "У деяких джерелах поштових повідомлень не можна переробити. Успішні результати ще відображаються.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Конструктор не може створювати джерело даних про runtime для налаштування кінцевої точки.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Активна карта не може реєструвати настрочену кінцеву точку для дій поштових даних.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Настроювання джерела даних кінцевої точки не може створювати шар ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Настроювання джерела даних кінцевої точки не вдалося повернути шар ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Настрочений шар кінцевої точки не пов'язаний з джерелом даних конструктора.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(повідомлення про помилку)",
@@ -11253,16 +12153,16 @@
           }
         },
         "vi": {
-          "file": "859cba7a507e",
+          "file": "ff63a1bd35f3",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -11309,6 +12209,31 @@
               "t": "Một số nguồn bật lên không thể truy vấn. Kết quả thành công vẫn được hiển thị.",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "Người xây dựng kinh nghiệm không thể tạo một nguồn dữ liệu thời gian chạy cho điểm kết thúc đã cấu hình.",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "Bản đồ hoạt động không thể đăng ký điểm kết thúc đã cấu hình cho hành động dữ liệu bật lên.",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "Nguồn dữ liệu kết thúc đã được cấu hình không thể tạo ra lớp ArcGIS.",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "Nguồn dữ liệu kết thúc đã được cấu hình không trở lại một lớp ArcGIS.",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "Lớp kết thúc được cấu hình không liên quan đến nguồn dữ liệu xây dựng kinh nghiệm.",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(lỗi gây ấn tượng)",
@@ -11563,16 +12488,16 @@
           }
         },
         "zh-hk": {
-          "file": "9bf37f38dd11",
+          "file": "422e97f98873",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -11619,6 +12544,31 @@
               "t": "無法查詢一些彈出來源 。 仍然顯示成功的成果 。",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "經驗建構器無法建立已設定的端點的运行時數據來源 。",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "作用中地圖無法登記已設定的彈出資料動作的端點 。",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "已設定的端點資料來源無法建立 ArcGIS 層 。",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "已設定的端點資料來源沒有傳回 ArcGIS 層 。",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "已設定的端點層沒有連結到它的經驗建構器資料來源 。",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(表情錯誤)",
@@ -11873,16 +12823,16 @@
           }
         },
         "zh-tw": {
-          "file": "9bf37f38dd11",
+          "file": "422e97f98873",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 59,
+            "machine": 64,
             "stale": 0,
-            "missing": 5
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -11929,6 +12879,31 @@
               "t": "無法查詢一些彈出來源 。 仍然顯示成功的成果 。",
               "src": "machine",
               "h": "cd8274015922"
+            },
+            "errRuntimeDataSource": {
+              "t": "經驗建構器無法建立已設定的端點的运行時數據來源 。",
+              "src": "machine",
+              "h": "641bc65e8f59"
+            },
+            "errMapCannotRegister": {
+              "t": "作用中地圖無法登記已設定的彈出資料動作的端點 。",
+              "src": "machine",
+              "h": "1d4c546dce3a"
+            },
+            "errDataSourceNoLayer": {
+              "t": "已設定的端點資料來源無法建立 ArcGIS 層 。",
+              "src": "machine",
+              "h": "f5fcc8a11f26"
+            },
+            "errDataSourceNoLayerReturned": {
+              "t": "已設定的端點資料來源沒有傳回 ArcGIS 層 。",
+              "src": "machine",
+              "h": "ab538a4fa540"
+            },
+            "errLayerNotLinked": {
+              "t": "已設定的端點層沒有連結到它的經驗建構器資料來源 。",
+              "src": "machine",
+              "h": "bf4c402f4686"
             },
             "exprError": {
               "t": "(表情錯誤)",
@@ -12299,16 +13274,16 @@
       },
       "locales": {
         "ar": {
-          "file": "bc893ad24f02",
+          "file": "1494938ab998",
           "counts": {
             "esri": 15,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -12485,6 +13460,16 @@
               "t": "ولم ترد الخدمة في الوقت المناسب.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "وأعيدت الخدمة {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "الخدمه أعادت خطأ",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "الميناء {port} مرفأ (آرك جي) المباشر عادة لا يمكن الوصول إليها من الهواتف أو خارج شبكتك إستخدمي \"أدابتور\" على المرفأ العادي",
@@ -12759,16 +13744,16 @@
           }
         },
         "bg": {
-          "file": "1bf8e9c81e75",
+          "file": "d9b4acbfbfe0",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -12945,6 +13930,16 @@
               "t": "Службата не отговори навреме.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "услугата върна HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "Службата върна грешка.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Порт {port} е директен порт на ArcGIS сървър. Обикновено не може да бъде достигнато от телефони или извън мрежата ви. Използвайте уеб адаптора URL на стандартния порт.",
@@ -13219,16 +14214,16 @@
           }
         },
         "bs": {
-          "file": "81127a0b81d8",
+          "file": "3efaf8da1116",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -13405,6 +14400,16 @@
               "t": "Služba nije odgovorila na vrijeme.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "servis je vratio HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "Servis je vratio grešku.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} je direktni port ArcGIS servera. Obično se ne može doći do njega sa telefona ili izvan vaše mreže. Koristite web Adaptor URL na standardnom portu.",
@@ -13679,16 +14684,16 @@
           }
         },
         "ca": {
-          "file": "5ac9557a4da3",
+          "file": "892b020d8cdc",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -13865,6 +14870,16 @@
               "t": "El servei no respon en el temps.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "El servei ha retornat HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "El servei ha retornat un error.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} és un port directe del servidor ArcGIS. Normalment no es pot contactar amb telèfons ni fora de la xarxa. Usa l' URL d' adaptador web al port estàndard.",
@@ -14139,16 +15154,16 @@
           }
         },
         "cs": {
-          "file": "a042329ec6fe",
+          "file": "4cf5cff8a577",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -14325,6 +15340,16 @@
               "t": "služba nereagovala včas.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "služba vrátil HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "služba vrátila chybu.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Přístav {port} je přímý port Arcgis Server. Obvykle se k němu nelze dostat z telefonů nebo mimo vaši síť. Použijte URL webového adaptéru na standardním portu.",
@@ -14599,16 +15624,16 @@
           }
         },
         "da": {
-          "file": "ff98a245cad5",
+          "file": "8fe9729fe7e1",
           "counts": {
             "esri": 16,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 90,
+            "machine": 92,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -14785,6 +15810,16 @@
               "t": "Tjenesten reagerede ikke i tide.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "tjenesten returnerede HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "tjenesten returnerede en fejl.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} er en direkte ArcGIS Server port. Det kan normalt ikke nås fra telefoner eller uden for dit netværk. Brug Web Adaptor URL på standardporten.",
@@ -15064,16 +16099,16 @@
           }
         },
         "de": {
-          "file": "60c34ddd0acc",
+          "file": "d7647838b051",
           "counts": {
             "esri": 16,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 90,
+            "machine": 92,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -15250,6 +16285,16 @@
               "t": "Der Dienst reagierte nicht rechtzeitig.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "Der Dienst hat HTTP zurückgegeben {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "Der Dienst hat einen Fehler zurückgegeben.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Hafen {port} ist ein direkter ArcGIS Server Port. Es kann normalerweise nicht von Telefonen oder außerhalb Ihres Netzwerks erreicht werden. Verwenden Sie die Web Adapter URL auf dem Standard-Port.",
@@ -15529,16 +16574,16 @@
           }
         },
         "el": {
-          "file": "0f1d5c51c95c",
+          "file": "b8a5eec5049b",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -15715,6 +16760,16 @@
               "t": "η υπηρεσία δεν ανταποκρίθηκε εγκαίρως.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "η υπηρεσία επέστρεψε HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "η υπηρεσία επέστρεψε ένα σφάλμα.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Θύρα {port} είναι μια άμεση θύρα ArcGIS Server. Συνήθως δεν μπορείτε να το βρείτε από τηλέφωνα ή εκτός δικτύου. Χρησιμοποιήστε το URL του προσαρμογέα ιστού στην τυπική θύρα.",
@@ -15989,16 +17044,16 @@
           }
         },
         "es": {
-          "file": "aab46cd982b5",
+          "file": "8c93e3d03615",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -16175,6 +17230,16 @@
               "t": "el servicio no respondió a tiempo.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "el servicio devuelto HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "el servicio regresó un error.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Puerto {port} es un puerto directo de ArcGIS Server. Normalmente no se puede llegar desde teléfonos o fuera de su red. Utilice la URL del adaptador Web en el puerto estándar.",
@@ -16449,16 +17514,16 @@
           }
         },
         "et": {
-          "file": "922a33647688",
+          "file": "93425e0a0ee8",
           "counts": {
             "esri": 14,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 91,
+            "machine": 93,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -16635,6 +17700,16 @@
               "t": "talitus ei vastanud õigeaegselt.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "teenus tagastas HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "teenus tagastas vea.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} ArcGIS Serveri otseport. Tavaliselt ei saa seda telefonist või väljaspool võrku. Kasutage veebiadaptori URL-i standardses pordis.",
@@ -16919,16 +17994,16 @@
           }
         },
         "fi": {
-          "file": "e4b5713f5b9a",
+          "file": "3140ba9bbb2e",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -17105,6 +18180,16 @@
               "t": "palvelu ei vastannut ajoissa.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "palautettu palvelu HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "palvelu palautti virheen.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Satama {port} on suora ArcGIS Server -portti. Sitä ei yleensä voi tavoittaa puhelimista tai verkon ulkopuolelta. Käytä Web Adaptorin URL- osoitetta standardiportissa.",
@@ -17379,16 +18464,16 @@
           }
         },
         "fr": {
-          "file": "da0232e259cd",
+          "file": "5da61be0a1f4",
           "counts": {
             "esri": 13,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 92,
+            "machine": 94,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -17565,6 +18650,16 @@
               "t": "le service n'a pas répondu à temps.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "le service a renvoyé HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "le service a retourné une erreur.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} est un port ArcGIS Server direct. Il ne peut généralement pas être atteint à partir de téléphones ou en dehors de votre réseau. Utilisez l'URL de l'adaptateur Web sur le port standard.",
@@ -17854,16 +18949,16 @@
           }
         },
         "he": {
-          "file": "7095ae722496",
+          "file": "298f3ba1c420",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -18040,6 +19135,16 @@
               "t": "השירות לא הגיב בזמן.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "השירות חזר HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "השירות החזיר טעות.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "הנמל Port {port} נמל ראשי של ArcGIS Server. בדרך כלל לא ניתן להגיע מטלפונים או מחוץ לרשת. השתמש בכתובת Web Fitor על הנמל הסטנדרטי.",
@@ -18314,16 +19419,16 @@
           }
         },
         "hr": {
-          "file": "8255efbc5d90",
+          "file": "abeb9f1fdc04",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -18500,6 +19605,16 @@
               "t": "Služba nije reagirala na vrijeme.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "usluga je vratila HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "usluga je vratila grešku.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} je izravni ArcGIS poslužiteljski port. Obično se ne može dobiti s telefona ili izvan vaše mreže. Koristite web Adaptor URL na standardnom portu.",
@@ -18774,16 +19889,16 @@
           }
         },
         "hu": {
-          "file": "1a410c84c9d2",
+          "file": "8b32700a0ed3",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -18960,6 +20075,16 @@
               "t": "a szolgálat nem válaszolt időben.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "a szolgáltatás visszatért HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "a szolgáltatás visszaadott egy hibát.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Kikötő {port} közvetlen ArcGIS szerver port. Általában nem érhető el telefonon vagy a hálózaton kívül. Használja a Web Adaptor URL a standard port.",
@@ -19234,16 +20359,16 @@
           }
         },
         "id": {
-          "file": "caa22c8c49b7",
+          "file": "fc4d59675ef0",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -19420,6 +20545,16 @@
               "t": "layanan tidak merespon dalam waktu.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "layanan mengembalikan HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "layanan mengembalikan kesalahan.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} adalah port server ArcGIS langsung. Biasanya tidak bisa dihubungi dari ponsel atau di luar jaringan Anda. Gunakan URL Adaptor Web pada port standar.",
@@ -19694,16 +20829,16 @@
           }
         },
         "it": {
-          "file": "29a71be61afb",
+          "file": "791a0f43c035",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -19880,6 +21015,16 @@
               "t": "il servizio non ha risposto in tempo.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "il servizio reso HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "il servizio ha restituito un errore.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Porto {port} è una porta diretta del server ArcGIS. Di solito non può essere raggiunto da telefoni o al di fuori della rete. Utilizzare l'URL Web Adaptor sulla porta standard.",
@@ -20154,16 +21299,16 @@
           }
         },
         "ja": {
-          "file": "a6570b6ccc96",
+          "file": "3ffc485a331e",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -20340,6 +21485,16 @@
               "t": "サービスは時間内に応答しなかった。",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "サービスが HTTP を返す {status}お問い合わせ",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "サービスがエラーを返す。",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "ポートレート {port} 直接 ArcGIS Server ポートです。 通常、電話やネットワークの外からアクセスできません。 標準ポートにWeb Adaptor URLを使用します。",
@@ -20614,16 +21769,16 @@
           }
         },
         "ko": {
-          "file": "2f70fd68fab3",
+          "file": "31dffdb1798b",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -20800,6 +21955,16 @@
               "t": "서비스는 시간에 응답하지 않았다.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "서비스 반환 HTTP {status}·",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "이 서비스는 오류를 반환합니다.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "항구 항구 {port} 직접 ArcGIS 서버 포트입니다. 그것은 일반적으로 전화 또는 네트워크 외부에서 도달 할 수 없습니다. 표준 포트에서 웹 어댑터 URL을 사용하십시오.",
@@ -21074,16 +22239,16 @@
           }
         },
         "lt": {
-          "file": "0c894a3df0ad",
+          "file": "1b83290ee761",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -21260,6 +22425,16 @@
               "t": "paslauga laiku neatsakė.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "grąžinta paslauga HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "paslauga grąžino klaidą.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Uostas {port} yra tiesioginis ArcGIS serverio prievadas. Jos paprastai negalima pasiekti telefonu ar už tinklo ribų. Naudoti Web Adaptor URL standartiniame prievade.",
@@ -21534,16 +22709,16 @@
           }
         },
         "lv": {
-          "file": "96d60e3935f9",
+          "file": "799e4e22b4de",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -21720,6 +22895,16 @@
               "t": "dienests neatbildēja laikā.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "pakalpojums atgriezās HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "pakalpojumā tika atgriezta kļūda.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Osta {port} ir tieša ArcGIS servera pieslēgvieta. To parasti nevar sasniegt no tālruņiem vai ārpus jūsu tīkla. Izmantojiet standarta porta tīmekļa adaptera URL.",
@@ -21994,16 +23179,16 @@
           }
         },
         "no": {
-          "file": "130e59761141",
+          "file": "35a8be1a8d7a",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -22180,6 +23365,16 @@
               "t": "Tjenesten reagerte ikke i tide.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "Tjenesten returnerte HTTP {status}..",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "Tjenesten returnerte en feil.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} er en direkte ArcGIS Server-port. Det kan vanligvis ikke nås fra telefoner eller utenfor nettverket. Bruk webadapter-adressen på standardporten.",
@@ -22454,16 +23649,16 @@
           }
         },
         "nl": {
-          "file": "33880798f3ee",
+          "file": "b784be8a78e7",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -22640,6 +23835,16 @@
               "t": "de dienst reageerde niet op tijd.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "de dienst gaf HTTP terug {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "de dienst gaf een fout terug.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Haven {port} is een directe ArcGIS Server poort. Het kan meestal niet worden bereikt via telefoons of buiten uw netwerk. Gebruik de webadapter URL op de standaard poort.",
@@ -22914,16 +24119,16 @@
           }
         },
         "pl": {
-          "file": "acf1b2fee45a",
+          "file": "87689ab033db",
           "counts": {
             "esri": 16,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 90,
+            "machine": 92,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -23100,6 +24305,16 @@
               "t": "usługa nie odpowiedziała na czas.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "usługi zwracane HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "usługa zwróciła błąd.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} jest bezpośrednim portem ArcGIS Server. Zazwyczaj nie można do niego dodzwonić się z telefonów lub spoza sieci. Użyj adresu URL Web Adaptora w standardowym porcie.",
@@ -23379,16 +24594,16 @@
           }
         },
         "pt-br": {
-          "file": "63053b7a2534",
+          "file": "21875e492826",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -23565,6 +24780,16 @@
               "t": "O serviço não respondeu a tempo.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "O serviço devolveu HTTP. {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "O serviço devolveu um erro.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Porto {port} é uma porta ArcGIS Server direta. Geralmente não pode ser acessado por telefones ou fora da sua rede. Use a URL do adaptador na porta padrão.",
@@ -23839,16 +25064,16 @@
           }
         },
         "pt-pt": {
-          "file": "0247b2399f06",
+          "file": "7cd0b1076053",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -24025,6 +25250,16 @@
               "t": "o serviço não respondeu a tempo.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "o serviço devolveu HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "o serviço devolveu um erro.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Porto {port} é uma porta ArcGIS Server direta. Geralmente não pode ser alcançado a partir de telefones ou fora da sua rede. Use o URL do Adaptador Web na porta padrão.",
@@ -24299,16 +25534,16 @@
           }
         },
         "ro": {
-          "file": "9ed617784e6b",
+          "file": "67b05c41d36c",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -24485,6 +25720,16 @@
               "t": "serviciul nu a răspuns la timp.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "serviciul returnat HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "serviciul a returnat o eroare.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} este un port direct al serverului ArcGIS. De obicei nu poate fi contactat de la telefoane sau în afara reţelei. Utilizați URL-ul Adaptor Web pe portul standard.",
@@ -24759,16 +26004,16 @@
           }
         },
         "ru": {
-          "file": "340671db9850",
+          "file": "6035e0a72e52",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -24945,6 +26190,16 @@
               "t": "Служба вовремя не ответила.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "Сервис вернул HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "Сервис вернул ошибку.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Порт {port} Прямой порт ArcGIS Server. Обычно его нельзя получить с телефона или за пределами вашей сети. Используйте URL-адрес веб-адаптера на стандартном порту.",
@@ -25219,16 +26474,16 @@
           }
         },
         "sk": {
-          "file": "40e792ebe5d9",
+          "file": "0f35424c5a2b",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -25405,6 +26660,16 @@
               "t": "služba nereagovala včas.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "služby vrátené HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "služba vrátila chybu.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Prístav {port} je priamy port ArcGIS servera. Zvyčajne sa to nedá dosiahnuť z telefónov alebo mimo siete. Použite URL webového adaptéra na štandardnom porte.",
@@ -25679,16 +26944,16 @@
           }
         },
         "sl": {
-          "file": "739b4a4955df",
+          "file": "2119d3f68d91",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -25865,6 +27130,16 @@
               "t": "služba se ni odzvala pravočasno.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "storitev je vrnila HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "je služba vrnila napako.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Vrata {port} je neposredno ArcGIS Server vrata. Običajno ga ni mogoče doseči s telefoni ali izven vašega omrežja. Uporabite URL spletnega adapterja na standardnih vratih.",
@@ -26139,16 +27414,16 @@
           }
         },
         "sr": {
-          "file": "f5d69432743d",
+          "file": "00ab1629615a",
           "counts": {
             "esri": 15,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 90,
+            "machine": 92,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -26325,6 +27600,16 @@
               "t": "Služba nije odgovorila na vreme.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "servis je vratio HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "Servis je vratio grešku.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port {port} je direktan ArcGIS Server port. Obično se ne može dobiti sa telefona ili izvan vaše mreže. Koristite Web Adaptor URL na standardnom portu.",
@@ -26604,16 +27889,16 @@
           }
         },
         "sv": {
-          "file": "32f85071d7cb",
+          "file": "56e5c2fa75c8",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -26790,6 +28075,16 @@
               "t": "Tjänsten svarade inte i tid.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "Tjänsten returnerade HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "Tjänsten returnerade ett fel.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port Port Port Port {port} är en direkt ArcGIS Server-port. Det kan vanligtvis inte nås från telefoner eller utanför ditt nätverk. Använd webbadaptor URL på standardporten.",
@@ -27064,16 +28359,16 @@
           }
         },
         "th": {
-          "file": "b2c866961e0b",
+          "file": "072235ac3e76",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -27250,6 +28545,16 @@
               "t": "การ รับ ใช้ ไม่ ได้ ตอบ สนอง ทัน เวลา.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "บริการคืน HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "บริการกลับมาเกิดข้อผิดพลาด",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "พอร์ต {port} เป็นพอร์ตเซิร์ฟเวอร์อาร์จีไอเอสโดยตรง ปกติ จะ ไม่ สามารถ ติด ต่อ โทรศัพท์ หรือ นอก เครือ ข่าย. ใช้ที่อยู่ URL ที่ปรับเว็บบนพอร์ตมาตรฐาน",
@@ -27524,16 +28829,16 @@
           }
         },
         "tr": {
-          "file": "0d4dedcc2110",
+          "file": "e6692f7c7f52",
           "counts": {
             "esri": 15,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 90,
+            "machine": 92,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -27710,6 +29015,16 @@
               "t": "Hizmet zamanında cevap vermedi.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "Hizmet HTTP geri döndü {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "Hizmet bir hata geri döndü.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Port Port {port} Doğrudan bir ArcGIS Server limanıdır. Genellikle telefonlardan veya ağınızın dışında ulaşılamaz. Web Adaptor URL'yi standart limanda kullanın.",
@@ -27989,16 +29304,16 @@
           }
         },
         "zh-cn": {
-          "file": "31b111da6520",
+          "file": "17ce8cab7139",
           "counts": {
             "esri": 17,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -28175,6 +29490,16 @@
               "t": "服务没有及时回复。",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "服务返回 HTTP {status}。 。 。 。",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "服务返回错误。",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "端口 {port} 是一个直接的 ArcGIS 服务器端口。 通常无法从电话或网络之外取得。 在标准端口使用Web适配器 URL.",
@@ -28449,16 +29774,16 @@
           }
         },
         "uk": {
-          "file": "53dd33b63393",
+          "file": "c9509f7b6ea3",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -28635,6 +29960,16 @@
               "t": "Служба не відповіла вчасно.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "Сервіс повернув HTTP {status}й",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "Сервіс повернув помилку.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Портфоліо {port} є прямим портом ArcGIS Server. Як правило, не можна дістатися з телефонів або за межами мережі. Використовуйте URL-адресу веб-адаптора на стандартному порту.",
@@ -28909,16 +30244,16 @@
           }
         },
         "vi": {
-          "file": "e79e9ea83dfe",
+          "file": "7fc3174a14eb",
           "counts": {
             "esri": 16,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -29095,6 +30430,16 @@
               "t": "không đáp ứng kịp thời.",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "dịch vụ đã trả lại HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "dịch vụ trả lại lỗi.",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "Cổng {port} là cổng máy chủ ArcGIS trực tiếp. Thường thì không thể lấy nó từ điện thoại hoặc bên ngoài mạng lưới của bạn. Dùng URL thích nghi Web trên cổng chuẩn.",
@@ -29369,16 +30714,16 @@
           }
         },
         "zh-hk": {
-          "file": "5f6355218392",
+          "file": "bbab5067e83b",
           "counts": {
             "esri": 15,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -29555,6 +30900,16 @@
               "t": "服務未及时回應。",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "服務傳回 HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "服務傳回錯誤 。",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "端口 {port} 是個直接的 ArcGIS 伺服器端口 。 通常無法從手機或您的網絡外接通它 。 在標準端口使用 Web 适应器 URL 。",
@@ -29829,16 +31184,16 @@
           }
         },
         "zh-tw": {
-          "file": "5f6355218392",
+          "file": "bbab5067e83b",
           "counts": {
             "esri": 15,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 89,
+            "machine": 91,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "displaySection": {
@@ -30015,6 +31370,16 @@
               "t": "服務未及时回應。",
               "src": "machine",
               "h": "9bd1558ce66a"
+            },
+            "testHttpStatus": {
+              "t": "服務傳回 HTTP {status}.",
+              "src": "machine",
+              "h": "973360ae6a3c"
+            },
+            "testServiceError": {
+              "t": "服務傳回錯誤 。",
+              "src": "machine",
+              "h": "bdf0a195fdd0"
             },
             "lintPort": {
               "t": "端口 {port} 是個直接的 ArcGIS 伺服器端口 。 通常無法從手機或您的網絡外接通它 。 在標準端口使用 Web 适应器 URL 。",

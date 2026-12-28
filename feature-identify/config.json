@@ -6,7 +6,7 @@
   "titleExpression": "",
   "excludedFields": "OBJECTID,GLOBALID,Shape,SHAPE,SHAPE.STAREA(),SHAPE.STLENGTH()",
   "expressions": [],
-  "linkText": "Click here for more info.",
+  "linkText": "Open link",
   "outlineColor": "#00ffff",
   "outlineWidth": 2,
   "noResultMessage": "No feature found at that location.",
